@@ -1,0 +1,145 @@
+@prefix bim: <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards#> .
+@prefix dcp: <http://www.semanticweb.org/giancarlodimarco/ontologies/2026/3/3dcp-mpp#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix swrl: <http://www.w3.org/2003/11/swrl#> .
+@prefix swrla: <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#> .
+@prefix swrlb: <http://www.w3.org/2003/11/swrlb#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:created a owl:AnnotationProperty .
+
+dcterms:language a owl:AnnotationProperty .
+
+dcterms:modified a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcp:FS_Id_ContractID rdfs:subPropertyOf bim:hasEmployerProjectCode .
+
+dcp:FS_Id_LabId rdfs:subPropertyOf bim:hasOriginator .
+
+dcp:FS_Id_ProgressiveNr rdfs:subPropertyOf bim:hasNumber .
+
+dcp:HWP rdfs:subClassOf bim:Hardware .
+
+dcp:HWT rdfs:subClassOf bim:Hardware .
+
+dcp:Ink_Formulation rdfs:subClassOf bim:InformationContainer .
+
+dcp:PE rdfs:subClassOf bim:Process .
+
+dcp:PrintingProject a owl:Class ;
+    rdfs:label "printing project" ;
+    rdfs:comment "A construction project (or work package) executed by 3D concrete printing. Enables use of BIM hasDeliverable to schedule passports and formulations via TIDP/MIDP." ;
+    rdfs:subClassOf bim:Project .
+
+dcp:PrintingTaskTeam a owl:Class ;
+    rdfs:label "printing task team" ;
+    rdfs:comment "Task team responsible for the printing works (ISO 19650 delivery team structure)." ;
+    rdfs:subClassOf bim:TaskTeam .
+
+dcp:S_Passport_01 bim:hasStatusCode "A1"^^xsd:string .
+
+dcp:TestingLaboratory a owl:Class ;
+    rdfs:label "testing laboratory" ;
+    rdfs:comment "Laboratory performing fresh- and hardened-specimen testing. Referenced by FS_Id_LabId." ;
+    rdfs:subClassOf bim:DeliveryTeam .
+
+dcp:hasBrand rdfs:subPropertyOf bim:hasManufacturer .
+
+dcp:producesPassport rdfs:domain dcp:TestingProcess ;
+    rdfs:subPropertyOf bim:produces .
+
+dcp:usesHWP_3dPrinter rdfs:subPropertyOf bim:facilitatedBy .
+
+dcp:usesHWP_Extruder rdfs:subPropertyOf bim:facilitatedBy .
+
+dcp:usesHWP_Mixer rdfs:subPropertyOf bim:facilitatedBy .
+
+dcp:usesHWP_Pump rdfs:subPropertyOf bim:facilitatedBy .
+
+dcp:usesHWT rdfs:domain dcp:TestingProcess ;
+    rdfs:subPropertyOf bim:facilitatedBy .
+
+<http://www.semanticweb.org/giancarlodimarco/ontologies/2026/3/3dcp-mpp/alignment> a owl:Ontology ;
+    rdfs:label "3DCP-MPP v0.04 — BIM-OIM non-invasive alignment"@en ;
+    dcterms:source <https://doi.org/10.5281/zenodo.19605035> ;
+    rdfs:comment "Separate alignment layer with nine class mappings, ten property mappings, seven integration classes and the three original 3DCP SWRL rules. Neither source vocabulary is modified. Rule validation uses temporary positive and negative individuals outside the delivered ABox."@en,
+        "Validation on 2026-12-27: the core, this bridge and the required BIM-OIM declarations were consistent and had no unsatisfiable classes under Pellet. All three SWRL rules passed positive and negative tests using temporary validation-only individuals."@en ;
+    owl:imports <file:///mnt/agents/output/3DCP-MPP_v0.04.ttl>,
+        <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards> .
+
+dcp:AuthorisedPassport a owl:Class ;
+    rdfs:label "authorised passport" ;
+    rdfs:comment "Specimen passport that has completed the review/acceptance workflow (mirrors BIMStandards AuthorisedInformationContainer). Inferred by rule r-3dcp-1." ;
+    rdfs:subClassOf dcp:S_Passport .
+
+dcp:IoTEnabledHardware a owl:Class ;
+    rdfs:label "IoT-enabled hardware" ;
+    rdfs:comment "Production or testing hardware equipped with IoT connectivity. Inferred by rule r-3dcp-3." .
+
+dcp:PrintabilityCompliant a owl:Class ;
+    rdfs:label "printability compliant" ;
+    rdfs:comment "Printability/buildability profile meeting the acceptance threshold. Inferred by rule r-3dcp-2 (threshold illustrative, to be set per project/EIR)." ;
+    rdfs:subClassOf dcp:InkR_PrintabilityBuildability .
+
+dcp:S_Passport rdfs:subClassOf bim:InformationContainer .
+
+dcp:TestingProcess a owl:Class ;
+    rdfs:label "testing process" ;
+    rdfs:comment "A testing event performed on a fresh or hardened specimen with testing hardware (HWT), producing test data that feed the Specimen Passport." ;
+    rdfs:subClassOf bim:Process .
+
+dcp:v_h a swrl:Variable .
+
+dcp:v_s a swrl:Variable .
+
+dcp:v_p a swrl:Variable .
+
+dcp:v_r a swrl:Variable .
+
+[] a swrl:Imp ;
+    rdfs:label "r-3dcp-1" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "A Specimen Passport carrying ISO 19650 status code A1 (accepted) is an AuthorisedPassport. Mirrors BIMStandards rules r-1/r-19 (review-and-accept inference)." ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 dcp:v_p ;
+                swrl:classPredicate dcp:S_Passport ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 dcp:v_p ;
+                swrl:argument2 "A1" ;
+                swrl:propertyPredicate bim:hasStatusCode ] ) ;
+    swrl:head ( [ a swrl:ClassAtom ;
+                swrl:argument1 dcp:v_p ;
+                swrl:classPredicate dcp:AuthorisedPassport ] ) .
+
+[] a swrl:Imp ;
+    rdfs:label "r-3dcp-3" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "Hardware with IoT connectivity is classified as IoTEnabledHardware (candidate node for digital-twin sensor streams)." ;
+    swrl:body ( [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 dcp:v_h ;
+                swrl:argument2 true ;
+                swrl:propertyPredicate dcp:hasIoT ] ) ;
+    swrl:head ( [ a swrl:ClassAtom ;
+                swrl:argument1 dcp:v_h ;
+                swrl:classPredicate dcp:IoTEnabledHardware ] ) .
+
+[] a swrl:Imp ;
+    rdfs:label "r-3dcp-2" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "A printability/buildability profile whose buildability score meets the threshold is PrintabilityCompliant. Threshold 0.7 is illustrative; set per project via the EIR / AcceptanceCriteriaForEachInformationRequirement. Mirrors BIMStandards rule r-10 (EIRCompliant)." ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 dcp:v_r ;
+                swrl:classPredicate dcp:InkR_PrintabilityBuildability ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 dcp:v_r ;
+                swrl:argument2 dcp:v_s ;
+                swrl:propertyPredicate dcp:hasBuildabilityScore ] [ a swrl:BuiltinAtom ;
+                swrl:arguments ( dcp:v_s 7e-01 ) ;
+                swrl:builtin swrlb:greaterThanOrEqual ] ) ;
+    swrl:head ( [ a swrl:ClassAtom ;
+                swrl:argument1 dcp:v_r ;
+                swrl:classPredicate dcp:PrintabilityCompliant ] ) .
+
