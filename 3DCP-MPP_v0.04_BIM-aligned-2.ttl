@@ -1,0 +1,4745 @@
+@prefix bim: <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards#> .
+@prefix dcp: <http://www.semanticweb.org/giancarlodimarco/ontologies/2026/3/3dcp-mpp#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <https://w3id.org/3dcp-mpp#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sqwrl: <http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#> .
+@prefix swrl: <http://www.w3.org/2003/11/swrl#> .
+@prefix swrla: <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#> .
+@prefix swrlb: <http://www.w3.org/2003/11/swrlb#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:created a owl:AnnotationProperty .
+
+dcterms:language a owl:AnnotationProperty .
+
+dcterms:modified a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+swrla:isRuleEnabled a owl:AnnotationProperty .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards> a owl:Ontology .
+
+bim:5.4.8_ActivitiesForAppointment a owl:Class ;
+    rdfs:subClassOf bim:5.4_Appointment .
+
+bim:AllocateResponsibilityForDeliveryOfInformationToLeadAppointedParties a owl:Class ;
+    rdfs:subClassOf bim:5.6_CollaborativeProductionOfInformation .
+
+bim:ArchitectureMaximumCapacityAndCurrentUtilizationOfTaskTeamsITInfrastructure a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ArchiveProjectInformationModel a owl:Class ;
+    rdfs:subClassOf bim:5.8_ProjectCloseOut ;
+    owl:disjointWith bim:CaptureLessonsLearnedForFutureProjects .
+
+bim:AssignmentForLevelOfInformationNeed a owl:Class ;
+    rdfs:subClassOf bim:EstablishProjectsInformationStandard ;
+    owl:disjointWith bim:StructuringAndClassifyingInformation .
+
+bim:AssociatedSupportAndServiceLevelAgreementsAvailableToTaskTeam a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:BIM_Stage_1 a owl:Class ;
+    rdfs:subClassOf bim:Project .
+
+bim:BIM_Stage_3 a owl:Class ;
+    rdfs:subClassOf bim:Project .
+
+bim:Bentley_AssettWise a owl:NamedIndividual .
+
+bim:Bentley_Enterprise_Bridge a owl:NamedIndividual .
+
+bim:Bentley_ProjectWise a owl:NamedIndividual .
+
+bim:BuildingInformationModelApp a owl:Class ;
+    rdfs:comment "ashareddigitalrepresentationofabuiltasset(3.2.8)tofacilitatedesign,constructionandoperationprocessestoformareliablebasisfordecisions" ;
+    rdfs:subClassOf bim:Software .
+
+bim:CapabilityAndCapacityAssessmentSummary a owl:Class ;
+    rdfs:comment "Theappointingpartyshouldreviewthecapabilityandcapacityoftheprospectivedeliveryteamtomeettheinformationrequirements.Thisreviewcanbedonebytheappointingparty,bytheprospectivedeliveryteamthemselvesorbyanindependentparty." ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:CapabilityAndCapacityReview a owl:Class ;
+    rdfs:subClassOf bim:5.2_InvitationToTender .
+
+bim:CaptureExistingAssetInformation a owl:Class ;
+    rdfs:subClassOf bim:EstablishInfoProductionMethodsAndProcedures ;
+    owl:disjointWith bim:GenerationReviewOrApprovalOfNewInformation .
+
+bim:CivilEngineer a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:CompositeInformationModel a owl:Class ;
+    rdfs:comment "3.3.11federationcreationofacompositeinformationmodel(3.3.8)fromseparateinformationcontainers(3.3.12)Note1toentry:Theseparateinformationcontainersusedduringfederationcancomefromdifferenttaskteams(3.2.7)." ;
+    rdfs:subClassOf bim:InformationModel .
+
+bim:Contractor a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:Crossrail a bim:BIMCompliant,
+        owl:NamedIndividual ;
+    bim:hasDeliverable bim:IC1,
+        bim:IC10 ;
+    rdfs:comment """TheCrossrailProject,nowknownastheElizabethLine,isoneofEurope'slargestinfrastructureprojects.ItinvolvestheconstructionofanewrailwaysystemthatlinkstheeastandwestofLondon,significantlyimprovingconnectivityandreducingtraveltimes.AkeyfeatureoftheCrossrailprojectisitspioneeringuseofBuildingInformationModeling(BIM)todesign,construct,andmanagethiscomplexinfrastructure(Taylor2017;2018)..
+
+
+TaylorM.(2017)Crossrail:BuildingaVirtualVersionofLondon'sElizabethline-TheDevelopmentoftheBIMEnvironment.ICEPublishing
+
+TaylorM.(2018)CrossrailProject:ApplicationofBIM(BuildingInformationModelling)andLessonsLearned.ICEPublishing""" .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards#DefineFunctionalAndNonFunctionalRequirementsSpecification.> a owl:Class ;
+    rdfs:subClassOf bim:5.1_AssessmentAndNeed .
+
+bim:DeliveryOfInformationToAppointingParty a owl:Class ;
+    rdfs:subClassOf bim:5.1_AssessmentAndNeed .
+
+bim:DeliveryTeamsHighLevelResponsibilityMatrix a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:DeliveryTeamsInformationDeliveryRiskAssessment a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:DeliveryTeamsMobilizationPlan a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:DevelopFederationStrategy a owl:Class ;
+    rdfs:subClassOf bim:5.1_AssessmentAndNeed .
+
+bim:Developer a owl:Class ;
+    rdfs:comment "Software/Applicationdeveloper" ;
+    rdfs:subClassOf bim:TechnologyOrganisation .
+
+bim:DrainageHighwaysEngineer a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:ElectricalEngineer a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:EmployersInformationRequirements a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:EstablishAcceptanceCriteriaForInformationRequirement a owl:Class ;
+    rdfs:subClassOf bim:5.1_AssessmentAndNeed .
+
+bim:EstablishAppointingPartysExchangeInformationRequirements a owl:Class ;
+    rdfs:subClassOf bim:5.2_InvitationToTender .
+
+bim:EstablishProjectsCDE a owl:Class ;
+    rdfs:subClassOf bim:5.6_CollaborativeProductionOfInformation .
+
+bim:EstablishProjectsInformationProductionMethodsAndProcedures a owl:Class ;
+    rdfs:subClassOf bim:5.1_AssessmentAndNeed .
+
+bim:EstablishProjectsInformationProtocol a owl:Class ;
+    rdfs:subClassOf bim:5.1_AssessmentAndNeed .
+
+bim:EstablishProjectsInformationRequirements a owl:Class ;
+    rdfs:subClassOf bim:5.1_AssessmentAndNeed .
+
+bim:EstablishProjectsReferenceInformationAndSharedResources a owl:Class ;
+    rdfs:subClassOf bim:5.1_AssessmentAndNeed .
+
+bim:EstablishSupportingInformationProspectiveLeadAppointedPartyMightNeed a owl:Class ;
+    rdfs:subClassOf bim:5.1_AssessmentAndNeed .
+
+bim:EstablishTenderResponseRequirementsAndEvaluationCriteria a owl:Class ;
+    rdfs:subClassOf bim:5.2_InvitationToTender .
+
+bim:ExemplarsOfSimilarInformationDeliverables a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:FacilitiesManager a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards#FunctionalAndNonFunctionalRequirementsSpecification.> a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:GeneralNonDisciplinary a owl:Class ;
+    rdfs:comment "Anyotherdisciplinenotincludedinthesetypicalsetofroles" ;
+    rdfs:subClassOf bim:Roles .
+
+bim:GeographicalLandSurveyor a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:HVACDesigner a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:IC2 a bim:InformationModel,
+        owl:NamedIndividual ;
+    bim:hasFileType ".DWG" ;
+    bim:hasInformationContainerName "PRJ123-XYZC-00-HVAC-L02-MEP-DRW-0001-A" ;
+    rdfs:comment """PRJ123:Projectidentifier.
+XYZC:Originatorcode(e.g.,thecompanyorindividualwhocreatedthedocument).
+00:Volumeorsystem(inthiscase,itmightindicateaproject-widedocumentorthemainvolume).
+HVAC:Specificsystemthedocumentpertainsto(Heating,Ventilation,andAirConditioning).
+L02:Levelorlocationwithintheproject(e.g.,secondfloor).
+MEP:Role(Mechanical,Electrical,andPlumbing).
+DRW:Documenttype(Drawing).
+0001:Documentidentifier(uniquenumber).
+A:Status(e.g.,Approved).
+Thisexampleisasimplifiedillustration.Theactualimplementationofthenamingconventioncanbemorecomplexandtailoredtothespecificneedsofaproject,includingmoreorfewerelementsasrequired.It'simportanttorefertotheISO19650documentationandanyorganizationalorproject-specificguidelineswhendevelopingorapplyinganamingconventionforinformationmanagement.""" .
+
+bim:IC3 a bim:InformationModel,
+        owl:NamedIndividual ;
+    bim:hasFileType "IFC" ;
+    bim:hasInformationContainerName "PRJ321-IJKL-00-MEP-XX-MIN-0007-D" ;
+    rdfs:comment """PRJ321:Projectidentifierforamixed-usedevelopment.
+IJKL:Originatorcode,representingtheMEPengineeringfirm.
+00:Volumeorsystem,indicatingproject-widerelevance.
+MEP:Role,relatedtoMechanical,Electrical,andPlumbing.
+XX:Level,indicatingnotapplicableorcross-disciplinary.
+MIN:Documenttype,indicatingmeetingminutes.
+0007:Documentidentifier,auniquenumberfortheseminutes.
+D:Status,indicatingDraft.""" .
+
+bim:IC4 a bim:InformationModel,
+        owl:NamedIndividual ;
+    bim:hasInformationContainerName "PRJ456-ABCD-01-AR-L03-DRW-1020-R1" ;
+    rdfs:comment """PRJ456:Projectidentifierforaspecificresidentialbuildingproject.
+ABCD:Originatorcode,representingthearchitecturalfirm.
+01:Volumeorsystem,indicatingthefirstvolumeoftheproject.
+AR:Role,specifyingthedocumentisrelatedtoArchitecture.
+L03:Level,indicatingthisdocumentpertainstothethirdfloor.
+DRW:Documenttype,indicatingadrawing.
+1020:Documentidentifier,auniquenumberforthisdrawing.
+R1:Status,indicatingRevision1.""" .
+
+bim:IC5 a bim:InformationModel,
+        owl:NamedIndividual ;
+    bim:hasInformationContainerName "PRJ654-LMNO-03-EL-L02-DRW-2050-P" ;
+    rdfs:comment """PRJ654:Projectidentifierforacommercialcomplex.
+LMNO:Originatorcode,representingtheelectricalcontractor.
+03:Volumeorsystem,indicatingthethirdvolumeoftheproject.
+EL:Role,specifyingthedocumentisrelatedtoElectricalworks.
+L02:Level,indicatingthedocumentpertainstothesecondfloor.
+DRW:Documenttype,indicatingadrawing.
+2050:Documentidentifier,auniquenumberforthisdrawing.
+P:Status,indicatingPublished.""" .
+
+bim:IC6 a bim:InformationModel,
+        owl:NamedIndividual ;
+    bim:hasInformationContainerName "PRJ789-EFGH-02-STR-G01-RPT-0305-" ;
+    rdfs:comment """PRJ789:Projectidentifierforanofficebuildingproject.
+EFGH:Originatorcode,representingthestructuralengineeringfirm.
+02:Volumeorsystem,indicatingthesecondvolumeoftheproject.
+STR:Role,specifyingthedocumentisrelatedtoStructuralEngineering.
+G01:Level,indicatinggroundlevelorgeneralinformation.
+RPT:Documenttype,indicatingareport.
+0305:Documentidentifier,auniquenumberforthisreport.
+B:Status,indicatingApproved.""" .
+
+bim:IC7 a bim:InformationModel,
+        owl:NamedIndividual ;
+    bim:hasFileType ".IFC" ;
+    bim:hasInformationContainerName "PRJ987-PQRS-04-LD-XX-SPE-0450-C" ;
+    bim:hasOriginator "PRJ987" ;
+    bim:hasVolume 4.0 ;
+    rdfs:comment """PRJ987:Projectidentifierforapublicparkproject.
+PQRS:Originatorcode,representingthelandscapedesignfirm.
+04:Volumeorsystem,indicatingthefourthvolumeoftheproject.
+LD:Role,relatedtoLandscapeDesign.
+XX:Level,indicatingnotapplicableorsite-wide.
+SPE:Documenttype,indicatingspecifications.
+0450:Documentidentifier,auniquenumberforthisspecification.
+C:Status,indicatingCommented(underreview).""" .
+
+bim:IC8 a bim:InformationModel,
+        owl:NamedIndividual ;
+    bim:hasFileType ".IFC" ;
+    bim:hasInformationContainerName "SC1-SFT-V1-01-M3-A-30_10_30-0001-S1-P02" ;
+    bim:hasVersion 10.0 .
+
+bim:IC9 a bim:InformationModel,
+        owl:NamedIndividual ;
+    bim:hasFileType "IFC" ;
+    bim:hasInformationContainerName "WBP-EDO-00-XX-SP-Z-0001" ;
+    bim:hasNumber 1 ;
+    bim:hasVersion 2 .
+
+bim:InformationContainerBreakdownStructure a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:InformationDeliveryPlanning a owl:Class ;
+    rdfs:subClassOf bim:5.1_AssessmentAndNeed .
+
+bim:IntellectualPropertyRightsOfInformation a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:InteriorDesigner a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:LandscapeArchitect a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:LevelOfInformationApproved a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:Los_Angeles-International_Airport a bim:BIMCompliant,
+        owl:NamedIndividual .
+
+bim:Manufacturer a owl:Class ;
+    rdfs:comment "Manufacturerofcomponents" ;
+    rdfs:subClassOf bim:TechnologyOrganisation .
+
+bim:MechanicalEngineer a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:MediumTermPlan a owl:Class ;
+    rdfs:subClassOf bim:InformationDeliveryPlans .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards#Objectives~goalsForCollaborativeProductionOfInformation> a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:Oslo_Airport_Expansion a bim:BIMCompliant,
+        owl:NamedIndividual .
+
+bim:PostAppointmentBIMExecutionPlan a owl:Class ;
+    rdfs:subClassOf bim:BIMExecutionPlan ;
+    owl:disjointWith bim:PreAppointmentBIMExecutionPlan .
+
+bim:Pre-existingAssetInformation a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ProfessionalServicesAgreement a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ProgressiveDevelopmentOfDesignIntentModelIntoVirtualConstructionModel a owl:Class ;
+    rdfs:subClassOf bim:5.7_InformationModelDelivery .
+
+bim:ProjectStakeholderAgreement a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ProposedITSchedule a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ProposedScheduleOfSoftwareHardwareITInfrastructure a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ProvisionOfCDEToManageAndStoreSharedInformation a owl:Class ;
+    rdfs:subClassOf bim:5.6_CollaborativeProductionOfInformation .
+
+bim:PublicHealthEngineer a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:QuantitySurveyor a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:ResponseToRequirement a owl:Class ;
+    rdfs:subClassOf bim:5.4_Appointment .
+
+bim:Royal_Adelaide_Hospital a bim:BIMCompliant,
+        owl:NamedIndividual .
+
+bim:SecurityOfInformation a owl:Class ;
+    rdfs:subClassOf bim:5.1_AssessmentAndNeed .
+
+bim:ShortTermPlan a owl:Class ;
+    rdfs:subClassOf bim:InformationDeliveryPlans .
+
+bim:SpecialistDesigner a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:SpecificationAndQuantityOfTaskTeamsHardware a owl:Class ;
+    rdfs:subClassOf bim:SpecificInformationProductionMethodsAndProcedures .
+
+bim:StructuralEngineer a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:Subcontractor a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:Supplier a owl:Class ;
+    rdfs:comment "Contractors/subcontractorsandanyotherserviceprovider" ;
+    rdfs:subClassOf bim:DeliveryTeam .
+
+bim:TaskInformation a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:TaskInformationDeliveryPlanTIDP a owl:Class ;
+    rdfs:comment "scheduleofinformationcontainersanddeliverydates,foraspecifictaskteam" ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:TaskInformationManagement a owl:Class ;
+    rdfs:subClassOf bim:5.6_CollaborativeProductionOfInformation .
+
+bim:TenderInformation a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:TownCountryPlanner a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:Vendor a owl:Class ;
+    rdfs:comment "Buyer/Selleroftechnology" ;
+    rdfs:subClassOf bim:TechnologyOrganisation .
+
+bim:VerificationOfDesignersIntentions a owl:Class ;
+    rdfs:subClassOf bim:5.6_CollaborativeProductionOfInformation .
+
+bim:accepts a owl:ObjectProperty ;
+    rdfs:domain bim:Actor ;
+    rdfs:range bim:InformationContainer ;
+    owl:inverseOf bim:isAcceptedBy .
+
+bim:aggregates a owl:ObjectProperty ;
+    owl:inverseOf bim:isAggregatedBy .
+
+bim:appoints a owl:ObjectProperty ;
+    owl:inverseOf bim:isAppointedBy .
+
+bim:assembles a owl:ObjectProperty ;
+    rdfs:domain bim:LeadAppointedParty ;
+    rdfs:range bim:DeliveryTeam .
+
+bim:authorityDeterminedBy a owl:ObjectProperty ;
+    owl:inverseOf bim:determinesAuthorityOf .
+
+bim:collaboratesWith a owl:ObjectProperty .
+
+bim:communicatesWith a owl:ObjectProperty .
+
+bim:competencyDeterminedBy a owl:ObjectProperty ;
+    rdfs:domain bim:AppointedParty ;
+    rdfs:range bim:BIMExecutionPlan ;
+    owl:inverseOf bim:determinesCompetencyOf .
+
+bim:comprises a owl:ObjectProperty .
+
+bim:consistsOf a owl:ObjectProperty ;
+    rdfs:domain bim:CommonDataEnvironment ;
+    rdfs:range bim:InformationContainer .
+
+bim:containsInformationAbout a owl:ObjectProperty ;
+    rdfs:comment "AnInformationContainerthatcontainsinformationordatarelatedtoaProject." ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( bim:Actor bim:InformationContainer bim:Process bim:ProfessionalIndemnityInsurance bim:Project bim:Technology ) ] .
+
+bim:contributedBy a owl:ObjectProperty ;
+    owl:inverseOf bim:contributesTo .
+
+bim:coversDataIn a owl:ObjectProperty ;
+    rdfs:domain bim:ProfessionalIndemnityInsurance ;
+    rdfs:range bim:InformationContainer .
+
+bim:coversRiskIn a owl:ObjectProperty ;
+    rdfs:comment "LinksProfessionalIndemnityInsurancetoProject,showinghowitreducesfinancialandliabilityrisksintheproject." ;
+    rdfs:domain bim:ProfessionalIndemnityInsurance ;
+    rdfs:range bim:Project .
+
+bim:definedBy a owl:ObjectProperty ;
+    owl:inverseOf bim:defines .
+
+bim:delivers a owl:ObjectProperty ;
+    rdfs:domain bim:Actor ;
+    rdfs:range bim:Project ;
+    owl:inverseOf bim:isDeliveredBy .
+
+bim:describedIn a owl:ObjectProperty ;
+    rdfs:domain bim:LevelOfInformationNeed ;
+    rdfs:range bim:AssetInformationRequirementsAIR,
+        bim:ExchangeInformationRequirementsEIR,
+        bim:OrganizationalInformationRequirementsOIR,
+        bim:ProjectInformationRequirementsPIR .
+
+bim:describes a owl:ObjectProperty ;
+    rdfs:domain bim:BIMExecutionPlan ;
+    rdfs:range bim:InformationManagementSolution,
+        bim:LevelOfInformationNeed ;
+    owl:inverseOf bim:isDescribedIn .
+
+bim:encapsulates a owl:ObjectProperty ;
+    rdfs:domain bim:OrganizationalInformationRequirementsOIR ;
+    rdfs:range bim:AssetInformationRequirementsAIR .
+
+bim:ensuresComplianceIn a owl:ObjectProperty ;
+    rdfs:comment "RepresentshowProfessionalIndemnityInsuranceensuresthattheProjectcomplieswithregulatoryandlegalstandards." ;
+    rdfs:domain bim:ProfessionalIndemnityInsurance ;
+    rdfs:range bim:Project .
+
+bim:ensuresIntegrityOf a owl:ObjectProperty ;
+    rdfs:domain bim:ProfessionalIndemnityInsurance ;
+    rdfs:range bim:InformationContainer .
+
+bim:establishedBy a owl:ObjectProperty ;
+    rdfs:domain bim:LevelOfInformationNeed ;
+    rdfs:range bim:AppointingParty ;
+    owl:inverseOf bim:establishes .
+
+bim:executedBy a owl:ObjectProperty ;
+    rdfs:domain bim:Process ;
+    rdfs:range bim:Actor .
+
+bim:hasBIMSpecificProperties a owl:DatatypeProperty ;
+    rdfs:subPropertyOf bim:hasProfessionalIndemnityInsuranceProperty .
+
+bim:hasCDEWebsiteAddress a owl:DatatypeProperty ;
+    rdfs:domain bim:CommonDataEnvironment ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasTechnologyCharacteristics .
+
+bim:hasClaimLimitPerYear a owl:DatatypeProperty ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf bim:hasFinancialAndCoverageProperties .
+
+bim:hasCode a owl:DatatypeProperty ;
+    rdfs:domain bim:Roles ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasPeopleInformation .
+
+bim:hasComplianceStatus a owl:DatatypeProperty ;
+    rdfs:subPropertyOf bim:hasRiskAndComplianceProperties .
+
+bim:hasContactEmail a owl:DatatypeProperty ;
+    rdfs:domain bim:Actor,
+        bim:Project ;
+    rdfs:subPropertyOf bim:hasProjectDetail .
+
+bim:hasContractType a owl:DatatypeProperty ;
+    rdfs:comment "LumpSum,CostReinbursible,etc." ;
+    rdfs:domain bim:Project ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasProjectDetail .
+
+bim:hasCoverageAmount a owl:DatatypeProperty ;
+    rdfs:range xsd:float ;
+    rdfs:subPropertyOf bim:hasFinancialAndCoverageProperties .
+
+bim:hasCoverageType a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasGeneralProperties .
+
+bim:hasDeductibleAmount a owl:DatatypeProperty ;
+    rdfs:range xsd:float ;
+    rdfs:subPropertyOf bim:hasFinancialAndCoverageProperties .
+
+bim:hasDeliverable a owl:ObjectProperty ;
+    rdfs:comment "ThisreferstospecificoutputsordatapackagesthathastobedeliveredfromaBIMproject.Forexample,anassetinformationmodel." ;
+    rdfs:domain bim:Project ;
+    rdfs:range bim:InformationContainer ;
+    owl:inverseOf bim:isDeliveredFrom .
+
+bim:hasDeliveryDate a owl:DatatypeProperty ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:dateTime,
+        xsd:dateTimeStamp ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasDeliveryMethod a owl:DatatypeProperty ;
+    rdfs:domain bim:Project ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasProjectDetail .
+
+bim:hasDeveloper a owl:DatatypeProperty ;
+    rdfs:domain bim:Technology ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasTechnologyCharacteristics .
+
+bim:hasDirectory a owl:DatatypeProperty ;
+    rdfs:comment "WIP,Shared..." ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasDuration a owl:DatatypeProperty ;
+    rdfs:domain bim:Process ;
+    rdfs:range xsd:positiveInteger ;
+    rdfs:subPropertyOf bim:hasProcessInformation .
+
+bim:hasEmployerName a owl:DatatypeProperty ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasExclusions a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasFinancialAndCoverageProperties .
+
+bim:hasFirstName a owl:DatatypeProperty ;
+    rdfs:domain bim:Actor,
+        bim:DeliveryTeam,
+        bim:Roles ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasPeopleInformation .
+
+bim:hasFormat a owl:DatatypeProperty ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasISOClassification a owl:DatatypeProperty ;
+    rdfs:comment """eachinformationcontainertohaveauniqueID,baseduponanagreedanddocumentedconventioncomprisedoffieldsseparatedbyadelimiter;
+b)eachfieldtobeassignedavaluefromanagreedanddocumentedcodificationstandard;c)eachinformationcontainertohavethefollowingattributesassigned:—status(suitability);—revision;—classification(inaccordancewiththeframeworkdefinedinISO12006-2);d)theabilityforinformationcontainerstotransitionbetweenstates;
+e)therecordingofthenameofuseranddatewheninformationcontainerrevisionstransitionbetweeneachstate;and
+f)controlledaccessataninformationcontainerlevel.""" ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasInformationStructure a owl:DatatypeProperty ;
+    rdfs:comment "Oneoftwooptions;structuredorunstructuredinformation" ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasInsuranceProvider a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasGeneralProperties .
+
+bim:hasIssueDate a owl:DatatypeProperty ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:dateTime,
+        xsd:dateTimeStamp ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasIssuePurpose a owl:DatatypeProperty ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasLastName a owl:DatatypeProperty ;
+    rdfs:domain bim:Actor,
+        bim:DeliveryTeam,
+        bim:Roles ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasPeopleInformation .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards#hasLevel/Location> a owl:DatatypeProperty ;
+    rdfs:comment "Auniqueidentifiershouldbedefinedforeachlevel/locationandfixedwithintheprojectinformationstandard.Itisrecommendedthatthecodeforlevel/locationfieldbe02charactersinlength.",
+        """Thefollowingstandardcodesshouldapply.
+ZZmultiplelevels/locations
+XXnolevel/locationapplicable
+00baselevel
+01level01
+02level02,etc.
+M1mezzanineabovelevel01
+M2mezzanineabovelevel02,etc.
+B1basementlevel1
+B2basementlevel2,etc.
+NOTE1Thislistcanbeexpandedwithproject-specificcodes.
+NOTE2Thelocationcodesforassetsotherthanbuildingsarelikelytorequireproject-specificcodes.""" ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasLevelOfInformationNeed a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasPlatform a owl:DatatypeProperty ;
+    rdfs:domain bim:CommonDataEnvironment ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasTechnologyCharacteristics .
+
+bim:hasPolicyEndDate a owl:DatatypeProperty ;
+    rdfs:range xsd:dateTime ;
+    rdfs:subPropertyOf bim:hasGeneralProperties .
+
+bim:hasPolicyHolder a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasGeneralProperties .
+
+bim:hasPolicyNumber a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasGeneralProperties .
+
+bim:hasPolicyRenewalStatus a owl:DatatypeProperty ;
+    rdfs:subPropertyOf bim:hasRiskAndComplianceProperties .
+
+bim:hasPolicyStartDate a owl:DatatypeProperty ;
+    rdfs:range xsd:dateTime ;
+    rdfs:subPropertyOf bim:hasGeneralProperties .
+
+bim:hasPreCondition a owl:DatatypeProperty ;
+    rdfs:comment "Conditionthatneedstobemetbeforeasteporentireprocesscanproceed." ;
+    rdfs:domain bim:InformationContainer,
+        bim:Process ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasProcessInformation .
+
+bim:hasPremiumCost a owl:DatatypeProperty ;
+    rdfs:range xsd:float ;
+    rdfs:subPropertyOf bim:hasFinancialAndCoverageProperties .
+
+bim:hasProcurementMethod a owl:DatatypeProperty ;
+    rdfs:comment "DesignBidBuild,DesignandBuild,ConstructionManagment,ManagementContractingetc." ;
+    rdfs:domain bim:Project ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasProjectDetail .
+
+bim:hasProjectName a owl:DatatypeProperty ;
+    rdfs:domain bim:InformationContainer,
+        bim:Project ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasProjectType a owl:DatatypeProperty ;
+    rdfs:comment "NewBuild;Extensions,Retrofitetc." ;
+    rdfs:domain bim:Project ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasProjectDetail .
+
+bim:hasRetroactiveDate a owl:DatatypeProperty ;
+    rdfs:subPropertyOf bim:hasRiskAndComplianceProperties .
+
+bim:hasRevision a owl:DatatypeProperty ;
+    rdfs:comment """Currentinformationcontainerscanexistacrossallthreestates,dependingontheirdevelopment.
+Thereshouldalsobeanarchivestate(see12.7)providingajournalofallinformationcontainertransactionsandanaudittrailoftheirdevelopment.""",
+        "EachinformationcontainermanagedthroughtheCDEshouldhavemetadataincluding:1.arevisioncode,inaccordancewithanagreedstandardforexampleIEC82045-1;and2.astatuscode,showingthepermitteduse(s)ofinformation.",
+        """ThecurrentrevisionofeachinformationcontainerwithintheCDEshouldbeinoneofthefollowingthreestates:
+—workinprogress(see12.2);—shared(see12.4);or—published(see12.6).""" ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasRiskAssessmentScore a owl:DatatypeProperty ;
+    rdfs:subPropertyOf bim:hasRiskAndComplianceProperties .
+
+bim:hasThirdPartyCoverage a owl:DatatypeProperty ;
+    rdfs:subPropertyOf bim:hasRiskAndComplianceProperties .
+
+bim:hasValue a owl:DatatypeProperty ;
+    rdfs:domain bim:Project ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf bim:hasProjectDetail .
+
+bim:hasVersion a owl:DatatypeProperty ;
+    rdfs:domain bim:Technology ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasWorkPlace a owl:DatatypeProperty ;
+    rdfs:domain bim:Actor,
+        bim:DeliveryTeam,
+        bim:Roles ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasPeopleInformation .
+
+bim:hasWorkflowState a owl:DatatypeProperty ;
+    rdfs:comment "—workinprogress(see12.2);—shared(see12.4);or—published(see12.6)." ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:identifies a owl:ObjectProperty ;
+    owl:inverseOf bim:isIdentifiedBy .
+
+bim:isApplicableTo a owl:ObjectProperty ;
+    rdfs:domain bim:ProfessionalIndemnityInsurance ;
+    rdfs:range bim:Process .
+
+bim:isApprovedBy a owl:ObjectProperty ;
+    rdfs:domain bim:ProjectBrief ;
+    rdfs:range bim:AssetOwnerOperator .
+
+bim:isAssociatedWith a owl:ObjectProperty ;
+    rdfs:comment "IndicatesthatProfessionalIndemnityInsuranceistiedtospecificProjects(e.g.,construction,infrastructure,orsmartbuildingprojects)." ;
+    rdfs:domain bim:ProfessionalIndemnityInsurance ;
+    rdfs:range bim:Project .
+
+bim:isClaimedBy a owl:ObjectProperty ;
+    rdfs:comment "SpecifiesthatanActorcanclaimProfessionalIndemnityInsurancefordamagesorliabilities." ;
+    rdfs:domain bim:ProfessionalIndemnityInsurance ;
+    rdfs:range bim:Actor .
+
+bim:isManagedBy a owl:ObjectProperty ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( bim:AppointingParty bim:InformationManager bim:LeadAppointedParty ) ] .
+
+bim:isProvidedFor a owl:ObjectProperty ;
+    rdfs:comment "LinksProfessionalIndemnityInsurancetoActortorepresentthatinsuranceisprovidedforspecificindividualsorgroups(e.g.,architects,engineers,BIMmanagers)." ;
+    rdfs:domain bim:ProfessionalIndemnityInsurance ;
+    rdfs:range bim:Actor .
+
+bim:isRelevantFor a owl:ObjectProperty ;
+    rdfs:comment "DenotesthatProfessionalIndemnityInsuranceisrelevantforprocesseswhereliabilitiesmightarise(e.g.,BIMcoordination,planning,orexecution)" ;
+    rdfs:domain bim:ProfessionalIndemnityInsurance ;
+    rdfs:range bim:Process .
+
+bim:isReponsibleFor a owl:ObjectProperty ;
+    rdfs:domain bim:Actor ;
+    rdfs:range bim:Project .
+
+bim:isReviewedBy a owl:ObjectProperty ;
+    rdfs:comment "ThisreferstotheinformationmodelsthathavebeenreviewedbyacompententactorinvolvedinaBIMcompliantproject.Asstatedinclause5.7.2(ISO19650-2),theLeadAppointedPartyshallundertakeareviewoftheinformationmodelinaccordancewithproject'sinformationproductionmethodsandprocedures." ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range bim:Actor ;
+    owl:inverseOf bim:reviews .
+
+bim:isSubmittedTo a owl:ObjectProperty ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range bim:CommonDataEnvironment ;
+    rdfs:subPropertyOf owl:topObjectProperty .
+
+bim:issuedBy a owl:ObjectProperty .
+
+bim:issuedTo a owl:ObjectProperty ;
+    rdfs:domain bim:AssetInformationRequirementsAIR,
+        bim:ExchangeInformationRequirementsEIR,
+        bim:ProjectInformationRequirementsPIR ;
+    rdfs:range bim:LeadAppointedParty .
+
+bim:issues a owl:ObjectProperty .
+
+bim:manages a owl:ObjectProperty ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( bim:AppointingParty bim:InformationManager bim:LeadAppointedParty ) ] ;
+    rdfs:range bim:CommonDataEnvironment .
+
+bim:mitigatesRiskIn a owl:ObjectProperty ;
+    rdfs:comment "RepresentshowProfessionalIndemnityInsurancemitigatesrisksinaspecificProcess." ;
+    rdfs:domain bim:ProfessionalIndemnityInsurance ;
+    rdfs:range bim:Process .
+
+bim:outcomeOf a owl:ObjectProperty ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range bim:Process .
+
+bim:preparedBy a owl:ObjectProperty ;
+    rdfs:domain bim:FederationStrategy,
+        bim:FederationStrategyOrInformationContainerBreakdownStructure,
+        bim:InformationDeliveryPlans,
+        bim:InformationDeliveryRiskAssessment,
+        bim:ResponseToInformationRequirement,
+        bim:ResponsibilityMatrix ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( bim:AppointedParty bim:LeadAppointedParty ) ] .
+
+bim:producedBy a owl:ObjectProperty ;
+    rdfs:domain bim:TechnologyOrganisation ;
+    rdfs:range bim:Technology ;
+    owl:inverseOf bim:produces .
+
+bim:protectsLiabilityOf a owl:ObjectProperty ;
+    rdfs:comment "IndicatesthatProfessionalIndemnityInsuranceprotectstheliabilityofaspecificActor." ;
+    rdfs:domain bim:ProfessionalIndemnityInsurance ;
+    rdfs:range bim:Actor .
+
+bim:providedBy a owl:ObjectProperty ;
+    rdfs:domain bim:DeliveryTeamsProposedMobilizationPlan,
+        bim:DeliveryTeamsRiskRegister ;
+    rdfs:range bim:LeadAppointedParty ;
+    owl:inverseOf bim:provides .
+
+bim:relatesToStorageOf a owl:ObjectProperty ;
+    rdfs:domain bim:ProfessionalIndemnityInsurance ;
+    rdfs:range bim:InformationContainer .
+
+bim:responsibleFor a owl:ObjectProperty .
+
+bim:reviewsCapacityOf a owl:ObjectProperty ;
+    rdfs:domain bim:AppointingParty ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( bim:AppointedParty bim:DeliveryTeam bim:LeadAppointedParty bim:ThirdPartyHostManagerOrSupportProjectsCDE ) ] .
+
+bim:specifiedBy a owl:ObjectProperty ;
+    rdfs:domain bim:AssetInformationRequirementsAIR,
+        bim:ExchangeInformationRequirementsEIR,
+        bim:ProjectInformationRequirementsPIR ;
+    rdfs:range bim:AppointingParty ;
+    owl:inverseOf bim:specifies .
+
+bim:stores a owl:ObjectProperty ;
+    rdfs:domain bim:CommonDataEnvironment ;
+    rdfs:range bim:InformationContainer .
+
+bim:submitsTo a owl:ObjectProperty ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range bim:InformationManagementSolution ;
+    rdfs:subPropertyOf owl:topObjectProperty .
+
+bim:testedBy a owl:ObjectProperty ;
+    owl:inverseOf bim:tests .
+
+<http://www.semanticweb.org/giancarlodimarco/ontologies/2026/3/3dcp-mpp> a owl:Ontology ;
+    rdfs:label "3DCP-MPP v0.04 — BIM-OIM aligned"@en ;
+    rdfs:comment "3dcp-mpp Ontology - 3D Concrete Printing (3DCP), Material-Production-Performance (MPP). Version 0.02: repaired and aligned with the BIMStandards ontology (ISO 19650 information management). Repairs: (1) unified namespace (the Ink branch previously used a placeholder namespace); (2) removed punning (IRIs previously declared as both classes and properties); (3) consolidated per-equipment duplicated datatype properties into generic ones (e.g. hasBrand, hasIoT, hasMaxLoadCapacity). Alignment: HWP/HWT subclass BIMStandards Hardware; PE and TestingProcess subclass Process; S_Passport and Ink_Formulation subclass InformationContainer (inheriting the ISO 19650 review/acceptance workflow and status codes); usesHWP_*/usesHWT subproperties of facilitatedBy; FS_Id fields mapped to the ISO 19650 container-identifier properties (hasOriginator, hasNumber, hasEmployerProjectCode); hasBrand subproperty of hasManufacturer. SWRL rules r-3dcp-1..3 mirror the BIMStandards compliance-inference patterns. The BIMStandards ontology axioms are embedded in this file for self-containment; in production, import it as a separate module instead. Version 0.03 (pre-flight hygiene): (1) removed 123 empty rdfs:subPropertyOf statements from the Turtle serialisation; (2) replaced restriction-valued rdfs:range/rdfs:domain statements with their intended class expressions (11 range, 21 domain; usesInk domain/range set to PE/Ink per documented intent) and corrected the usesHWP_Pump range to HWP_Pump; (3) asserted rdf:type dcp:Ink for the two ink individuals; (4) corrected the RDF/XML encoding of the SWRL built-in argument list (literal list member now emitted as proper cons cells). BIMStandards-side content unchanged.",
+        "Independent validation of the core and bridge passed with no unsatisfiable classes; all three 3DCP SWRL rules produced the expected positive classifications and no negative-case classifications. The full merged graph retains the documented inherited BIM-OIM source inconsistency for source fidelity."@en,
+        "Version 0.04 updates the original v0.03 aligned ontology with the final article tables: reinforcement components, environmental conditions, direct ink-component links, the completed rheology property set and the illustrative Specimen Passport. The original namespace and all three original 3DCP SWRL rules are preserved. Ten orphaned duplicate restrictions were removed, and ten attached DCP datatype restrictions were aligned to their declared property ranges to remove unsatisfiable hardware classes. The original BIM-OIM content is unchanged. Validation note: the inherited BIM-OIM source has an independent inconsistency because bim:IC7 has bim:hasVolume \"4\"^^xsd:decimal while bim:hasVolume has range xsd:string. This source axiom is retained unchanged for non-invasive fidelity."@en ;
+    owl:versionIRI <urn:absolute:0.04bim> ;
+    owl:versionInfo "Version 0.04 - BIM-aligned, article-based release" .
+
+dcp:FS_Id a owl:Class ;
+    rdfs:subClassOf dcp:F_Specimen .
+
+dcp:FS_Id_BatchNr a owl:DatatypeProperty ;
+    rdfs:range xsd:integer .
+
+dcp:FS_Id_ContractID a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasEmployerProjectCode .
+
+dcp:FS_Id_CountryCode a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+dcp:FS_Id_LabId a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasOriginator .
+
+dcp:FS_Id_ProgressiveNr a owl:DatatypeProperty ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf bim:hasNumber .
+
+dcp:FS_Id_TimeStamp a owl:DatatypeProperty ;
+    rdfs:range xsd:integer .
+
+dcp:FS_Metadata a owl:Class ;
+    rdfs:subClassOf dcp:F_Specimen .
+
+dcp:HWP3 a owl:DatatypeProperty .
+
+dcp:HWPE a owl:DatatypeProperty .
+
+dcp:HWTF a owl:DatatypeProperty .
+
+dcp:HWTP a owl:DatatypeProperty .
+
+dcp:HWTR a owl:DatatypeProperty .
+
+dcp:HWT_FlowTable a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTF_DropFrequency ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTF_DropHeight ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTF_TableDiameter ;
+            owl:someValuesFrom xsd:integer ],
+        dcp:HWT .
+
+dcp:HWT_Penetrometer a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTP_LoadIncrement ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTP_NeedleArea ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTP_PenetrationDepth ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTP_PenetrationResistance ;
+            owl:someValuesFrom xsd:integer ],
+        dcp:HWT .
+
+dcp:HWT_SlumpFlowCone a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTS_ConeVolume ;
+            owl:someValuesFrom xsd:float ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTS_SegregationIndex ;
+            owl:someValuesFrom xsd:float ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTS_SpreadDiameter ;
+            owl:someValuesFrom xsd:float ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTS_T50Time ;
+            owl:someValuesFrom xsd:integer ],
+        dcp:HWT .
+
+dcp:Ink_Preset_Panels_01 a dcp:Ink,
+        owl:NamedIndividual ;
+    dcp:hasInkP_Formulation dcp:Formulation_Preset_01 ;
+    dcp:hasInk_W_I_ratio 3.5e-01 .
+
+dcp:Ink_Reinforcement_01 a dcp:Ink_Reinforcement,
+        owl:NamedIndividual ;
+    rdfs:label "Ink Reinforcement 01"@en ;
+    ns1:hasReinforcementType dcp:RT_SteelFibre_01 .
+
+dcp:PrintingProject a owl:Class ;
+    rdfs:label "printing project" ;
+    rdfs:comment "A construction project (or work package) executed by 3D concrete printing. Enables use of BIM hasDeliverable to schedule passports and formulations via TIDP/MIDP." ;
+    rdfs:subClassOf bim:Project .
+
+dcp:PrintingTaskTeam a owl:Class ;
+    rdfs:label "printing task team" ;
+    rdfs:comment "Task team responsible for the printing works (ISO 19650 delivery team structure)." ;
+    rdfs:subClassOf bim:TaskTeam .
+
+dcp:S_Passport_01 a dcp:S_Passport,
+        owl:NamedIndividual ;
+    rdfs:label "S Passport 01"@en ;
+    bim:hasStatusCode "A1"^^xsd:string ;
+    ns1:FS_Id_BatchNr 3 ;
+    ns1:FS_Id_ContractID "XJ-2026-014"^^xsd:string ;
+    ns1:FS_Id_CountryCode "CN"^^xsd:string ;
+    ns1:FS_Id_LabId "XJTLU-3DP-LAB"^^xsd:string ;
+    ns1:FS_Id_ProgressiveNr 7 ;
+    ns1:FS_Id_TimeStamp 202607110930 ;
+    ns1:hasInkReference dcp:Ink_Bespoke_Wall_01 .
+
+dcp:TestingLaboratory a owl:Class ;
+    rdfs:label "testing laboratory" ;
+    rdfs:comment "Laboratory performing fresh- and hardened-specimen testing. Referenced by FS_Id_LabId." ;
+    rdfs:subClassOf bim:DeliveryTeam .
+
+dcp:comprisesAdmixture a owl:ObjectProperty ;
+    rdfs:domain dcp:Ink_Formulation_Bespoke ;
+    rdfs:range dcp:Ink_Admixtures .
+
+dcp:comprisesCement a owl:ObjectProperty ;
+    rdfs:domain dcp:Ink_Formulation_Bespoke ;
+    rdfs:range dcp:Ink_Cement .
+
+dcp:comprisesPowder a owl:ObjectProperty ;
+    rdfs:domain dcp:Ink_Formulation_Preset ;
+    rdfs:range dcp:InkP_Powder .
+
+dcp:comprisesWater a owl:ObjectProperty ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( dcp:Ink_Formulation_Bespoke dcp:Ink_Formulation_Preset ) ] ;
+    rdfs:range dcp:Ink_Water .
+
+dcp:hasAcceleratorDosage a owl:DatatypeProperty ;
+    rdfs:comment "%bwob.Reducesinterlayerdelay,boostsgreenstrength(ASTMC494)." ;
+    rdfs:domain dcp:AT_AdmixtureType ;
+    rdfs:range xsd:double .
+
+dcp:hasAdmixtureType a owl:ObjectProperty ;
+    rdfs:comment "InkB_Admixturecanreferencemultipleadmixturetypeinstances." ;
+    rdfs:domain dcp:Ink_Admixtures ;
+    rdfs:range dcp:AT_AdmixtureType .
+
+dcp:hasAmbientTemperature a owl:DatatypeProperty ;
+    rdfs:label "hasAmbientTemperature"@en ;
+    rdfs:domain dcp:FS_EnvConditions ;
+    rdfs:range xsd:double .
+
+dcp:hasBeadWidthVariation a owl:DatatypeProperty ;
+    rdfs:label "hasBeadWidthVariation"@en ;
+    rdfs:domain dcp:InkR_PrintabilityBuildability ;
+    rdfs:range xsd:double .
+
+dcp:hasBlaineFineness a owl:DatatypeProperty ;
+    rdfs:comment "m²/kg.Influencesreactionrate&opentime(ASTMC150)." ;
+    rdfs:domain dcp:CT_CementType ;
+    rdfs:range xsd:double .
+
+dcp:hasC3SContent a owl:DatatypeProperty ;
+    rdfs:comment "%byweight.Controlsearlyhydrationheat(ASTMC150)." ;
+    rdfs:domain dcp:CT_CementType ;
+    rdfs:range xsd:double .
+
+dcp:hasCementType a owl:ObjectProperty ;
+    rdfs:comment "Linkscementcomponenttospecificcementtypeclass." ;
+    rdfs:domain dcp:Ink_Cement ;
+    rdfs:range dcp:CT_CementType .
+
+dcp:hasChloride a owl:DatatypeProperty ;
+    rdfs:comment "mg/L.Criticalthresholdforreinforcementcorrosion(ASTMC1602)." ;
+    rdfs:domain dcp:WT_WaterType ;
+    rdfs:range xsd:double .
+
+dcp:hasDynamicYieldsStress a owl:DatatypeProperty ;
+    rdfs:label "hasDynamicYieldsStress"@en ;
+    rdfs:comment "Identifier preserved verbatim from the final article table; no silent renaming applied."@en ;
+    rdfs:domain dcp:InkR_Rheological ;
+    rdfs:range xsd:double .
+
+dcp:hasExtrudabilityIndex a owl:DatatypeProperty ;
+    rdfs:comment "0-1scale.Easeofcontinuousnozzleflow(ASTMC1611)." ;
+    rdfs:domain dcp:InkR_Workability ;
+    rdfs:range xsd:double .
+
+dcp:hasExtrusionPressureStability a owl:DatatypeProperty ;
+    rdfs:label "hasExtrusionPressureStability"@en ;
+    rdfs:domain dcp:InkR_PrintabilityBuildability ;
+    rdfs:range xsd:double .
+
+dcp:hasFibreDosage a owl:DatatypeProperty ;
+    rdfs:label "hasFibreDosage"@en ;
+    rdfs:domain dcp:RT_ReinforcementType ;
+    rdfs:range xsd:double .
+
+dcp:hasFibreLength a owl:DatatypeProperty ;
+    rdfs:label "hasFibreLength"@en ;
+    rdfs:domain dcp:RT_ReinforcementType ;
+    rdfs:range xsd:double .
+
+dcp:hasFibreType a owl:DatatypeProperty ;
+    rdfs:label "hasFibreType"@en ;
+    rdfs:domain dcp:RT_ReinforcementType ;
+    rdfs:range xsd:string .
+
+dcp:hasGreenStrength a owl:DatatypeProperty ;
+    rdfs:label "hasGreenStrength"@en ;
+    rdfs:domain dcp:InkR_Stability ;
+    rdfs:range xsd:double .
+
+dcp:hasHS_CompressiveStrength a owl:DatatypeProperty ;
+    rdfs:label "hasHS CompressiveStrength"@en ;
+    rdfs:domain dcp:H_Specimen ;
+    rdfs:range xsd:double .
+
+dcp:hasHS_CubeDimension a owl:DatatypeProperty ;
+    rdfs:label "hasHS CubeDimension"@en ;
+    rdfs:domain dcp:H_Specimen ;
+    rdfs:range xsd:string .
+
+dcp:hasHS_FlexuralStrength a owl:DatatypeProperty ;
+    rdfs:label "hasHS FlexuralStrength"@en ;
+    rdfs:domain dcp:H_Specimen ;
+    rdfs:range xsd:double .
+
+dcp:hasInitialSettingTime a owl:DatatypeProperty ;
+    rdfs:comment "min.Mustexceedtotalprintduration(ASTMC403)." ;
+    rdfs:domain dcp:CT_CementType ;
+    rdfs:range xsd:double .
+
+dcp:hasInkB_Formulation a owl:ObjectProperty ;
+    rdfs:comment "BespokeinkformulationbasedonInkB_Cement,InkB_Admixture,InkW_Water." ;
+    rdfs:range dcp:Ink_Formulation_Bespoke .
+
+dcp:hasInkP_Formulation a owl:ObjectProperty ;
+    rdfs:comment "PresetinkformulationbasedonInkP_Powder,InkW_Water." ;
+    rdfs:range dcp:Ink_Formulation_Preset .
+
+dcp:hasInk_Recipe a owl:DatatypeProperty ;
+    rdfs:label "hasInk Recipe"@en ;
+    rdfs:domain dcp:Ink ;
+    rdfs:range xsd:string .
+
+dcp:hasInk_Rheology a owl:ObjectProperty ;
+    rdfs:comment "Linksinkinstancetoitsmeasuredrheologicalprofile." ;
+    rdfs:domain dcp:Ink ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( dcp:InkR_PrintabilityBuildability dcp:InkR_Rheological dcp:InkR_Stability dcp:InkR_Workability ) ] .
+
+dcp:hasInk_Type a owl:DatatypeProperty ;
+    rdfs:domain dcp:Ink .
+
+dcp:hasInk_W_I_ratio a owl:DatatypeProperty ;
+    rdfs:comment "Water-to-Inkmassratio.Primarycontrolforporosity&strength." ;
+    rdfs:domain dcp:Ink ;
+    rdfs:range xsd:double .
+
+dcp:hasLayerDeformationRate a owl:DatatypeProperty ;
+    rdfs:label "hasLayerDeformationRate"@en ;
+    rdfs:domain dcp:InkR_PrintabilityBuildability ;
+    rdfs:range xsd:double .
+
+dcp:hasMaxAggregateSize a owl:DatatypeProperty ;
+    rdfs:comment "mm.Mustbe≤1/3nozzlediametertopreventclogging(ASTMF3392)." ;
+    rdfs:domain dcp:Ink_Cement ;
+    rdfs:range xsd:double .
+
+dcp:hasMaxStackableLayers a owl:DatatypeProperty ;
+    rdfs:label "hasMaxStackableLayers"@en ;
+    rdfs:domain dcp:InkR_PrintabilityBuildability ;
+    rdfs:range xsd:double .
+
+dcp:hasOpenTime a owl:DatatypeProperty ;
+    rdfs:comment "min.Printablewindow;mustexceedtotalprintduration(ASTMF3392)." ;
+    rdfs:domain dcp:InkR_Stability ;
+    rdfs:range xsd:double .
+
+dcp:hasOpenTimeLimit a owl:DatatypeProperty ;
+    rdfs:label "hasOpenTimeLimit"@en ;
+    rdfs:domain dcp:InkR_PrintabilityBuildability ;
+    rdfs:range xsd:double .
+
+dcp:hasPCE_Dosage a owl:DatatypeProperty ;
+    rdfs:comment "%bwob.Polycarboxylateetherforhigh-rangewaterreduction(ASTMC494)." ;
+    rdfs:domain dcp:AT_AdmixtureType ;
+    rdfs:range xsd:double .
+
+dcp:hasPH a owl:DatatypeProperty ;
+    rdfs:comment "pH.Acceptablerange4.0–9.0forpredictablehydration(ASTMC1602)." ;
+    rdfs:domain dcp:WT_WaterType ;
+    rdfs:range xsd:double .
+
+dcp:hasPlasticViscosity a owl:DatatypeProperty ;
+    rdfs:comment "Pa·s.Post-yieldviscousresistance;affectsextrusionsmoothness(ASTMC1611)." ;
+    rdfs:domain dcp:InkR_Rheological ;
+    rdfs:range xsd:double .
+
+dcp:hasPumpabilityIndex a owl:DatatypeProperty ;
+    rdfs:label "hasPumpabilityIndex"@en ;
+    rdfs:domain dcp:InkR_PrintabilityBuildability ;
+    rdfs:range xsd:double .
+
+dcp:hasRelativeHumidity a owl:DatatypeProperty ;
+    rdfs:label "hasRelativeHumidity"@en ;
+    rdfs:domain dcp:FS_EnvConditions ;
+    rdfs:range xsd:double .
+
+dcp:hasRetarderDosage a owl:DatatypeProperty ;
+    rdfs:comment "%bwob.Extendsopentimeforlarge/hotclimateprints(ASTMC494)." ;
+    rdfs:domain dcp:AT_AdmixtureType ;
+    rdfs:range xsd:double .
+
+dcp:hasSlumpFlowRetention a owl:DatatypeProperty ;
+    rdfs:label "hasSlumpFlowRetention"@en ;
+    rdfs:domain dcp:InkR_PrintabilityBuildability ;
+    rdfs:range xsd:double .
+
+dcp:hasSpecimenDimensions a owl:DatatypeProperty ;
+    rdfs:label "hasSpecimenDimensions"@en ;
+    rdfs:domain dcp:FS_Physical ;
+    rdfs:range xsd:string .
+
+dcp:hasStaticYieldStress a owl:DatatypeProperty ;
+    rdfs:comment "Pa.Initialflowresistance;governsbuildability(ASTMC1611)." ;
+    rdfs:domain dcp:InkR_Rheological ;
+    rdfs:range xsd:double .
+
+dcp:hasTDS a owl:DatatypeProperty ;
+    rdfs:comment "mg/L.Totaldissolvedsolidsaffectingadmixtureefficiency(ASTMC1602)." ;
+    rdfs:domain dcp:WT_WaterType ;
+    rdfs:range xsd:double .
+
+dcp:hasThixotropyIndex a owl:DatatypeProperty ;
+    rdfs:label "hasThixotropyIndex"@en ;
+    rdfs:domain dcp:InkR_Rheological ;
+    rdfs:range xsd:double .
+
+dcp:hasVMA_Dosage a owl:DatatypeProperty ;
+    rdfs:comment "%bwob.Celluloseether/biopolymerforthixotropy&buildability(ASTMC1611)." ;
+    rdfs:domain dcp:AT_AdmixtureType ;
+    rdfs:range xsd:double .
+
+dcp:hasWaterType a owl:ObjectProperty ;
+    rdfs:comment "Ink_WaterusesWater_Typeandisusedinbothinktypes." ;
+    rdfs:domain dcp:Ink_Water ;
+    rdfs:range dcp:WT_WaterType .
+
+dcp:producesPassport a owl:ObjectProperty ;
+    rdfs:label "produces passport" ;
+    rdfs:comment "A testing process produces (data recorded in) a Specimen Passport. Specialises BIMStandards produces." ;
+    rdfs:domain dcp:TestingProcess ;
+    rdfs:range dcp:S_Passport ;
+    rdfs:subPropertyOf bim:produces .
+
+dcp:usesHWT a owl:ObjectProperty ;
+    rdfs:label "uses HWT" ;
+    rdfs:comment "Testing hardware used by a testing process. Specialises BIMStandards facilitatedBy." ;
+    rdfs:domain dcp:TestingProcess ;
+    rdfs:range dcp:HWT ;
+    rdfs:subPropertyOf bim:facilitatedBy .
+
+bim:5.4.1_ConfirmDeliveryTeamsBIMExecutionPlan a owl:Class ;
+    rdfs:subClassOf bim:5.4_Appointment .
+
+bim:5.4.2_EstablishDeliveryTeamsDetailedResponsibilityMatrix a owl:Class ;
+    rdfs:subClassOf bim:5.4_Appointment .
+
+bim:5.4.3_EstablishLeadAppointedPartysExchangeInformationRequirements a owl:Class ;
+    rdfs:subClassOf bim:5.4_Appointment .
+
+bim:5.4.4_EstablishTaskInformationDeliveryPlan a owl:Class ;
+    rdfs:subClassOf bim:5.4_Appointment .
+
+bim:5.4.5_EstablishMasterInformationDeliveryPlan a owl:Class ;
+    rdfs:subClassOf bim:5.4_Appointment .
+
+bim:5.4.6_CompleteLeadAppointedPartysAppointmentDocuments a owl:Class ;
+    rdfs:subClassOf bim:5.4_Appointment .
+
+bim:5.4.7_CompleteAppointedPartysAppointmentDocuments a owl:Class ;
+    rdfs:subClassOf bim:5.4_Appointment .
+
+bim:AcceptanceCriteriaForEachInformationRequirement a owl:Class ;
+    rdfs:comment "evidencerequiredforconsideringthatrequirementshavebeenfulfilled" ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:Agent a owl:Class .
+
+bim:AssessTaskTeamCapabilityAndCapacity a owl:Class ;
+    rdfs:subClassOf bim:5.3_TenderResponse .
+
+bim:AssetOwnerOperator a owl:Class ;
+    rdfs:comment "actor(3.2.1)responsibleforinitiatingaprojectandapprovingthebrief" ;
+    rdfs:subClassOf bim:DeliveryTeam .
+
+bim:BIM_Stage_2 a owl:Class ;
+    rdfs:subClassOf bim:Project .
+
+bim:CaptureLessonsLearnedForFutureProjects a owl:Class ;
+    rdfs:subClassOf bim:5.8_ProjectCloseOut .
+
+bim:CheckAvailabilityOfReferenceInformationAndSharedResources a owl:Class ;
+    rdfs:subClassOf bim:5.6_CollaborativeProductionOfInformation .
+
+bim:Client a owl:Class ;
+    rdfs:subClassOf bim:Roles .
+
+bim:CollaborativeBIMLiabilityInsurance a owl:Class ;
+    rdfs:comment """Coverslegalliabilitiesarisingfrommulti-partycollaborationinBIMprojects.
+
+Protectsagainstdisputesovermodelownership,sharedresponsibilities,anddatadiscrepancies.
+
+SuitableforBIMcoordinators,federatedmodelmanagers,andintegratedprojectdelivery(IPD)teams.""" ;
+    rdfs:subClassOf bim:ProfessionalIndemnityInsurance .
+
+bim:CompileDeliveryTeamsTenderResponse a owl:Class ;
+    rdfs:subClassOf bim:5.3_TenderResponse .
+
+bim:CyberProfessionalIndemnityInsurance a owl:Class ;
+    rdfs:comment """Coverscybersecuritybreaches,hackingincidents,andunauthorizeddataaccessincloud-basedBIMenvironments.
+
+Protectsagainstdataloss,ransomwareattacks,andliabilityforcompromisedBIMfiles.
+
+Essentialforfirmsusingcloud-hostedCommonDataEnvironments(CDEs)anddigitaltwintechnologies""" ;
+    rdfs:subClassOf bim:ProfessionalIndemnityInsurance .
+
+bim:DeliveryTeamsProposedMobilizationPlan a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:DeliveryTeamsRiskRegister a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:DesignAndConstructionProfessionalIndemnityInsurance a owl:Class ;
+    rdfs:comment """Coverscontractorsanddesign-buildfirmsusingBIMforprojectdelivery.
+
+ProtectsagainstmisinterpretationofBIMmodels,coordinationerrors,anddesignflawsleadingtoconstructionissues.
+
+Suitableforcontractors,developers,andconstructionmanagers.""" ;
+    rdfs:subClassOf bim:ProfessionalIndemnityInsurance .
+
+bim:DigitalTwinAndSmartBuildingProfessionalIndemnityInsurance a owl:Class ;
+    rdfs:comment """Coverslegalrisksassociatedwithpredictiveanalytics,AI-drivenautomation,anddigitaltwinmodelinginBIM.
+
+Protectsfirmsinvolvedinsmartcityprojects,assetmanagement,andAI-drivenconstructionplanning.
+
+Relevantforfacilitymanagers,digitalconstructionfirms,andIoT-integratedBIMspecialists.""" ;
+    rdfs:subClassOf bim:ProfessionalIndemnityInsurance .
+
+bim:EstablishDeliveryTeamsCapabilityAndCapacity a owl:Class ;
+    rdfs:subClassOf bim:5.3_TenderResponse .
+
+bim:EstablishDeliveryTeamsMobilizationPlan a owl:Class ;
+    rdfs:subClassOf bim:5.3_TenderResponse .
+
+bim:EstablishDeliveryTeamsPreAppointmentBIMExecutionPlan a owl:Class ;
+    rdfs:subClassOf bim:5.3_TenderResponse .
+
+bim:EstablishDeliveryTeamsRiskRegister a owl:Class ;
+    rdfs:subClassOf bim:5.3_TenderResponse .
+
+bim:FederationStrategy a owl:Class ;
+    rdfs:comment "Thedefinitionofthefederationstrategyandtheinformationcontainerbreakdownstructurearebothstrategicactivitiesrelatedtotheprojectorassetandtheyshouldbeagreedcollaboratively.Theyshouldbeownedandmanagedbyfunctionsthatunderstandthestrategicapproachtoprojectdeliveryandassetmanagement." ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:FederationStrategyOrInformationContainerBreakdownStructure a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:GenerateInformation a owl:Class ;
+    rdfs:subClassOf bim:5.6_CollaborativeProductionOfInformation .
+
+bim:GenerationReviewOrApprovalOfNewInformation a owl:Class ;
+    rdfs:subClassOf bim:EstablishInfoProductionMethodsAndProcedures .
+
+bim:GreenBuildingSustainabilityProfessionalIndemnityInsurance a owl:Class ;
+    rdfs:comment """Coverserrorsrelatedtoenergymodeling,sustainabilitycompliance,andenvironmentalimpactassessmentsinBIMprojects.
+
+ProtectsfirmsdesigningLEED,BREEAM,andnet-zeroenergybuildingsusingBIM.
+
+Essentialforsustainabilityconsultants,energymodelers,andarchitectsusingBIMforclimate-resilientdesign.""" ;
+    rdfs:subClassOf bim:ProfessionalIndemnityInsurance .
+
+bim:IC1 a bim:InformationModel,
+        owl:NamedIndividual ;
+    bim:hasFileType ".RVt" ;
+    bim:hasInformationContainerName "101JB-BIMicon-SD-GF-DR-A-010" .
+
+bim:InformationDeliveryRiskAssessment a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:InformationModelReview a owl:Class ;
+    rdfs:subClassOf bim:5.6_CollaborativeProductionOfInformation .
+
+bim:IntellectualPropertyProfessionalIndemnityInsurance a owl:Class ;
+    rdfs:comment """Coversclaimsofcopyrightinfringement,patentdisputes,andunauthorizeduseofBIMsoftwareormodels.
+
+ProtectsBIMconsultantsandfirmsfromlegalactionoverproprietaryBIMelements,scripts,andautomateddesigntools.
+
+CriticalforfirmsdevelopingcustomBIMsoftware,digitaltwins,orparametricdesignalgorithms.""" ;
+    rdfs:subClassOf bim:ProfessionalIndemnityInsurance .
+
+bim:JointVentureProfessionalIndemnityInsurance a owl:Class ;
+    rdfs:comment """CoversBIM-relatedliabilitiesinjointventuresandmulti-disciplinaryprojectcollaborations.
+
+Protectsfirmsinvolvedinlarge-scaleinfrastructureprojectswhereBIMdataissharedacrossdifferentorganizations.
+
+Suitableforconsortiums,public-privatepartnerships(PPPs),andmega-projectteamsusingBIM.""" ;
+    rdfs:subClassOf bim:ProfessionalIndemnityInsurance .
+
+bim:LatentDefectsProfessionalIndemnityInsurance a owl:Class ;
+    rdfs:comment """CoversdesignormodelingerrorsinBIMthatleadtoconstructiondefectsdiscoveredyearsafterprojectcompletion.
+
+Protectsarchitects,engineers,andBIMspecialistsfromliabilityrelatedtostructuralfailuresorincorrectdigitalspecifications.
+
+Recommendedforprojectswithlong-termlifecycleBIMintegration.""" ;
+    rdfs:subClassOf bim:ProfessionalIndemnityInsurance .
+
+bim:MobilizeInformationTechnology a owl:Class ;
+    rdfs:subClassOf bim:5.5_Mobilization .
+
+bim:MobilizeResources a owl:Class ;
+    rdfs:subClassOf bim:5.5_Mobilization .
+
+bim:NominateIndividualsToUndertakeInformationManagementFunction a owl:Class ;
+    rdfs:subClassOf bim:5.3_TenderResponse .
+
+bim:PlanOfWork a owl:Class ;
+    rdfs:comment "Aplanofworkmaybeextendedtoincludethestagesindemolitionandrecyclingofaproject.",
+        "documentthatdetailsprincipalstagesinthedesign,constructionworkandmaintenanceofaprojectandidentifiesthemaintasksandpeople" ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:PreAppointmentBIMExecutionPlan a owl:Class ;
+    rdfs:subClassOf bim:BIMExecutionPlan .
+
+bim:ProjectBrief a owl:Class ;
+    rdfs:comment "Ownershighlevelrequirements,intent,motivation" ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ProjectsInformationProductionMethodsAndProcedures a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ProjectsInformationProtocol a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ReferenceInformationAndSharedResources a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ResponseToInformationRequirement a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ResponsibilityMatrix a owl:Class ;
+    rdfs:comment """Aresponsibilitymatrixshouldbegeneratedaspartoftheinformationdeliveryplanningprocessinoneormorelevelsofdetail.Theaxesofaresponsibilitymatrixshouldidentify:
+—informationmanagementfunctions;and—eitherprojectorassetinformationmanagementtasks,orinformationdeliverablesasappropriate.""",
+        "Chartthatdescribestheparticipationbyvariousfunctionsincompletingtasksordeliverables.Aresponsibilitymatrixcanindicateaccountability,consultationandinforming,alongsidetheobligationtocompletetasksordeliverables." ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ReviewAndAuthorizeInformationModel a owl:Class ;
+    rdfs:subClassOf bim:5.7_InformationModelDelivery .
+
+bim:ReviewInformationAndApproveForSharing a owl:Class ;
+    rdfs:subClassOf bim:5.6_CollaborativeProductionOfInformation .
+
+bim:StandardProfessionalIndemnityInsurance a owl:Class ;
+    rdfs:comment """Coverserrors,omissions,andnegligenceinBIMdesignandconsultancyservices.
+
+Protectsarchitects,engineers,andBIMmanagersfromlegalclaimsduetomistakesinBIMmodels,drawings,orspecifications.
+
+Typicallyrequiredbyprofessionalassociationsandprojectcontracts.""" ;
+    rdfs:subClassOf bim:ProfessionalIndemnityInsurance .
+
+bim:StructuringAndClassifyingInformation a owl:Class ;
+    rdfs:subClassOf bim:EstablishProjectsInformationStandard .
+
+bim:SubmitInformationModelForAppointingPartyAcceptance a owl:Class ;
+    rdfs:subClassOf bim:5.7_InformationModelDelivery .
+
+bim:SubmitInformationModelForLeadAppointedPartyAuthorization a owl:Class ;
+    rdfs:subClassOf bim:5.7_InformationModelDelivery .
+
+bim:SupportingInformationProspectiveLeadAppointedPartyMneedToUnderstandEvaluateInformationRequirement a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:TechnologyAndErrorsAndOmissionsInsurance a owl:Class ;
+    rdfs:comment """Coverssoftware-relatederrors,dataprocessingfailures,andmodelinteroperabilityissues.
+
+Protectsagainstclaimsarisingfromfaultyalgorithms,inaccurate3Dcoordination,andintegrationissueswithdifferentBIMtools.
+
+EssentialforBIMsoftwaredevelopers,digitalconstructionfirms,andITconsultantsinconstructio""" ;
+    rdfs:subClassOf bim:ProfessionalIndemnityInsurance .
+
+bim:TenderResponseRequirementsAndEvaluationCriteria a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:TestProjectsInformationProductionMethodsAndProcedures a owl:Class ;
+    rdfs:subClassOf bim:5.5_Mobilization .
+
+bim:UndertakeQualityAssuranceCheck a owl:Class ;
+    rdfs:subClassOf bim:5.6_CollaborativeProductionOfInformation .
+
+bim:contributesTo a owl:ObjectProperty ;
+    rdfs:domain bim:OrganizationalInformationRequirementsOIR,
+        bim:ProjectInformationModelPIM,
+        bim:ProjectInformationRequirementsPIR ;
+    rdfs:range bim:AssetInformationModelAIM,
+        bim:ExchangeInformationRequirementsEIR,
+        bim:ProjectInformationRequirementsPIR .
+
+bim:defines a owl:ObjectProperty .
+
+bim:determinesAuthorityOf a owl:ObjectProperty ;
+    rdfs:domain [ a owl:Class ;
+            owl:intersectionOf ( bim:Contract bim:LeadAppointedParty ) ] ;
+    rdfs:range bim:Actor .
+
+bim:determinesCompetencyOf a owl:ObjectProperty ;
+    rdfs:domain bim:BIMExecutionPlan ;
+    rdfs:range bim:AppointedParty .
+
+bim:establishes a owl:ObjectProperty ;
+    rdfs:domain bim:AppointingParty ;
+    rdfs:range bim:AcceptanceCriteriaForEachInformationRequirement,
+        bim:ProjectsInformationProtocol,
+        bim:ReferenceInformationAndSharedResources,
+        bim:SpecificInformationProductionMethodsAndProcedures,
+        bim:SupportingInformationProspectiveLeadAppointedPartyMneedToUnderstandEvaluateInformationRequirement,
+        bim:TenderResponseRequirementsAndEvaluationCriteria .
+
+bim:hasEmployerProjectCode a owl:DatatypeProperty ;
+    rdfs:domain bim:InformationContainer,
+        bim:Project ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasManufacturer a owl:DatatypeProperty ;
+    rdfs:domain bim:Technology ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasTechnologyCharacteristics .
+
+bim:isAcceptedBy a owl:ObjectProperty ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range bim:Actor .
+
+bim:isAggregatedBy a owl:ObjectProperty .
+
+bim:isAppointedBy a owl:ObjectProperty ;
+    rdfs:domain bim:LeadAppointedParty ;
+    rdfs:range bim:Client .
+
+bim:isDeliveredFrom a owl:ObjectProperty ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range bim:Project .
+
+bim:isDescribedIn a owl:ObjectProperty ;
+    rdfs:domain bim:Process ;
+    rdfs:range bim:PlanOfWork .
+
+bim:isIdentifiedBy a owl:ObjectProperty .
+
+bim:provides a owl:ObjectProperty ;
+    rdfs:domain bim:CommonDataEnvironment ;
+    rdfs:range bim:ThirdPartyHostManagerOrSupportProjectsCDE .
+
+bim:specifies a owl:ObjectProperty ;
+    rdfs:domain bim:AssetInformationRequirementsAIR,
+        bim:ExchangeInformationRequirementsEIR ;
+    rdfs:range bim:AssetInformationModelAIM,
+        bim:ProjectInformationModelPIM .
+
+bim:tests a owl:ObjectProperty ;
+    rdfs:domain bim:LeadAppointedParty ;
+    rdfs:range bim:ProjectsInformationProductionMethodsAndProcedures .
+
+dcp:AT_Superplasticizer_PCE a dcp:AT_AdmixtureType,
+        owl:NamedIndividual .
+
+dcp:AT_VMA_Cellulose a dcp:AT_AdmixtureType,
+        owl:NamedIndividual .
+
+dcp:CT_OPC_TypeI_II a dcp:CT_CementType,
+        owl:NamedIndividual ;
+    dcp:hasBlaineFineness 3.8e+02 ;
+    dcp:hasC3SContent 5.2e+01 ;
+    dcp:hasInitialSettingTime 1.45e+02 .
+
+dcp:FS_Physical a owl:Class ;
+    rdfs:subClassOf dcp:F_Specimen .
+
+dcp:Formulation_Bespoke_01 a dcp:Ink_Formulation_Bespoke,
+        owl:NamedIndividual ;
+    dcp:comprisesAdmixture dcp:InkB_Admix_01,
+        dcp:InkB_Admix_02 ;
+    dcp:comprisesCement dcp:InkB_Cement_01 ;
+    dcp:comprisesWater dcp:InkW_01 .
+
+dcp:Formulation_Preset_01 a dcp:Ink_Formulation_Preset,
+        owl:NamedIndividual ;
+    dcp:comprisesPowder dcp:InkP_Powder_01 ;
+    dcp:comprisesWater dcp:InkW_01 .
+
+dcp:HWPM_CounterCurrent a owl:DatatypeProperty ;
+    rdfs:subPropertyOf dcp:HWPM .
+
+dcp:HWPP a owl:DatatypeProperty .
+
+dcp:HWT_Flex a owl:Class ;
+    rdfs:comment "AddFlexometertypeswhenneeded" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom dcp:HWTF_ServoHydraulic ;
+            owl:onProperty dcp:hasHWTF_Type ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasBrand ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasIoT ;
+            owl:someValuesFrom xsd:boolean ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasModel ;
+            owl:someValuesFrom xsd:string ],
+        dcp:HWT .
+
+dcp:HWT_Flexometer a owl:ObjectProperty .
+
+dcp:InkP_Powder_01 a dcp:InkP_Powder,
+        owl:NamedIndividual ;
+    rdfs:comment "Factory-blendeddrymixofcement+pre-dosedadmixtures." .
+
+dcp:InkR_Profile_01 a dcp:InkR_PrintabilityBuildability,
+        dcp:InkR_Rheological,
+        dcp:InkR_Stability,
+        dcp:InkR_Workability,
+        owl:NamedIndividual ;
+    dcp:hasBuildabilityScore 1.25e+01 ;
+    dcp:hasExtrudabilityIndex 8.5e-01 ;
+    dcp:hasOpenTime 4.8e+01 ;
+    dcp:hasPlasticViscosity 1.455e+02 ;
+    dcp:hasStaticYieldStress 3.2e+02 .
+
+dcp:Ink_Bespoke_Wall_01 a dcp:Ink,
+        owl:NamedIndividual ;
+    dcp:hasInkB_Formulation dcp:Formulation_Bespoke_01 ;
+    dcp:hasInk_Rheology dcp:InkR_Profile_01 ;
+    dcp:hasInk_W_I_ratio 3.8e-01 ;
+    dcp:usesInk_Admixtures dcp:InkB_Admix_01,
+        dcp:InkB_Admix_02 ;
+    dcp:usesInk_Cement dcp:InkB_Cement_01 ;
+    dcp:usesInk_Water dcp:InkW_01 .
+
+dcp:PE a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:usesHWP_3dPrinter ;
+            owl:someValuesFrom dcp:HWP_3dPrinter ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:usesHWP_Extruder ;
+            owl:someValuesFrom dcp:HWP_Extruder ],
+        bim:Process,
+        dcp:3dcp-mpp .
+
+dcp:RT_SteelFibre_01 a dcp:RT_ReinforcementType,
+        owl:NamedIndividual ;
+    rdfs:label "RT SteelFibre 01"@en .
+
+dcp:WT_Potable a dcp:WT_WaterType,
+        owl:NamedIndividual ;
+    dcp:hasChloride 3.5e+01 ;
+    dcp:hasPH 7.2e+00 ;
+    dcp:hasTDS 2.1e+02 .
+
+dcp:hasHWP3G_PositionalAccuracy a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:range xsd:float .
+
+dcp:hasHWPEV_ContactPressure a owl:DatatypeProperty ;
+    rdfs:comment "N" ;
+    rdfs:range xsd:float .
+
+dcp:hasHWPEV_DepositionRate a owl:DatatypeProperty ;
+    rdfs:comment "kg/min" ;
+    rdfs:range xsd:float .
+
+dcp:hasHWPMC_DischargeRate a owl:DatatypeProperty ;
+    rdfs:comment "L/min" ;
+    rdfs:range xsd:float .
+
+dcp:hasHWTRC_PressureDrop a owl:DatatypeProperty ;
+    rdfs:comment "bar" ;
+    rdfs:domain dcp:HWTR_Capillary ;
+    rdfs:range xsd:float .
+
+dcp:hasHWTRR_TemperatureControl a owl:DatatypeProperty ;
+    rdfs:comment "°C" ;
+    rdfs:domain dcp:HWTR_Rotational ;
+    rdfs:range xsd:float .
+
+dcp:hasHWTRR_TorqueResolution a owl:DatatypeProperty ;
+    rdfs:comment "N·m" ;
+    rdfs:domain dcp:HWTR_Rotational ;
+    rdfs:range xsd:float .
+
+dcp:hasHWTS_ConeVolume a owl:DatatypeProperty ;
+    rdfs:comment "L" ;
+    rdfs:range xsd:float .
+
+dcp:hasHWTS_SegregationIndex a owl:DatatypeProperty ;
+    rdfs:comment "%" ;
+    rdfs:range xsd:float .
+
+dcp:hasHWTS_SpreadDiameter a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:range xsd:float .
+
+dcp:hasInkBuildability a owl:ObjectProperty ;
+    rdfs:label "hasInkBuildability"@en ;
+    rdfs:domain dcp:Ink ;
+    rdfs:range dcp:InkR_PrintabilityBuildability .
+
+dcp:hasInkReference a owl:ObjectProperty ;
+    rdfs:label "hasInkReference"@en ;
+    rdfs:domain dcp:S_Passport ;
+    rdfs:range dcp:Ink .
+
+dcp:hasInk_Printability a owl:ObjectProperty ;
+    rdfs:label "hasInk Printability"@en ;
+    rdfs:domain dcp:Ink ;
+    rdfs:range dcp:InkR_PrintabilityBuildability .
+
+dcp:hasInk_Stability a owl:ObjectProperty ;
+    rdfs:label "hasInk Stability"@en ;
+    rdfs:domain dcp:Ink ;
+    rdfs:range dcp:InkR_Stability .
+
+dcp:hasInk_Workability a owl:ObjectProperty ;
+    rdfs:label "hasInk Workability"@en ;
+    rdfs:domain dcp:Ink ;
+    rdfs:range dcp:InkR_Workability .
+
+dcp:hasReinforcementType a owl:ObjectProperty ;
+    rdfs:label "hasReinforcementType"@en ;
+    rdfs:domain dcp:Ink_Reinforcement ;
+    rdfs:range dcp:RT_ReinforcementType .
+
+dcp:usesHWP_Mixer a owl:ObjectProperty ;
+    rdfs:range dcp:HWP_Mixer ;
+    rdfs:subPropertyOf bim:facilitatedBy .
+
+dcp:usesHWP_Pump a owl:ObjectProperty ;
+    rdfs:range dcp:HWP_Pump ;
+    rdfs:subPropertyOf bim:facilitatedBy .
+
+dcp:usesInk a owl:ObjectProperty ;
+    rdfs:domain dcp:PE ;
+    rdfs:range dcp:Ink .
+
+dcp:usesInk_Admixtures a owl:ObjectProperty ;
+    rdfs:label "usesInk Admixtures"@en ;
+    rdfs:domain dcp:Ink ;
+    rdfs:range dcp:Ink_Admixtures .
+
+dcp:usesInk_Cement a owl:ObjectProperty ;
+    rdfs:label "usesInk Cement"@en ;
+    rdfs:domain dcp:Ink ;
+    rdfs:range dcp:Ink_Cement .
+
+dcp:usesInk_Reinforcement a owl:ObjectProperty ;
+    rdfs:label "usesInk Reinforcement"@en ;
+    rdfs:domain dcp:Ink ;
+    rdfs:range dcp:Ink_Reinforcement .
+
+dcp:usesInk_Water a owl:ObjectProperty ;
+    rdfs:label "usesInk Water"@en ;
+    rdfs:domain dcp:Ink ;
+    rdfs:range dcp:Ink_Water .
+
+sqwrl:groupBy a swrl:Builtin .
+
+bim:5.8_ProjectCloseOut a owl:Class ;
+    rdfs:subClassOf bim:Process .
+
+bim:ApprovedDeliverable a owl:Class ;
+    rdfs:subClassOf bim:BIMExecutionPlan .
+
+bim:AssetInformationModelAIM a owl:Class ;
+    rdfs:comment "informationrequirements(3.3.2)inrelationtotheoperationofanasset(3.2.8)" ;
+    rdfs:subClassOf bim:InformationModel .
+
+bim:AuthorisedInformationContainer_AP a owl:Class ;
+    rdfs:subClassOf bim:AuthorisedInformationContainer .
+
+bim:Contract a owl:Class ;
+    rdfs:comment "Themainconstructioncontract" ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:EstablishInfoProductionMethodsAndProcedures a owl:Class ;
+    rdfs:subClassOf bim:5.6_CollaborativeProductionOfInformation .
+
+bim:EstablishProjectsInformationStandard a owl:Class ;
+    rdfs:subClassOf bim:5.1_AssessmentAndNeed .
+
+bim:Hardware a owl:Class ;
+    rdfs:subClassOf bim:Technology .
+
+bim:IC10 a owl:NamedIndividual ;
+    bim:hasDeliverable bim:IC10 ;
+    bim:hasFileType "PDF" ;
+    bim:hasInformationContainerName "CR-XRL-Z3-RGN-CR001-50005" ;
+    bim:hasOriginator "CR" ;
+    rdfs:comment "https://learninglegacy.crossrail.co.uk/wp-content/uploads/2017/02/12F-002-03_Crossrail-BIM-Principles_CR-XRL-Z3-RGN-CR001-50005-Revision-5.0.pdf" .
+
+bim:InformationManagementSolution a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:LeadAppointedPartyEIR a owl:Class ;
+    rdfs:subClassOf bim:InformationRequirement .
+
+bim:ProjectInformationModelPIM a owl:Class ;
+    rdfs:comment "Note1toentry:Duringtheproject,theprojectinformationmodelcanbeusedtoconveythedesignintent(sometimescalledthedesignintentmodel)orthevirtualrepresentationoftheasset(3.2.8)tobeconstructed(sometimescalledthevirtualconstructionmodel).",
+        "informationmodel(3.3.8)relatingtothedeliveryphase(3.2.11)" ;
+    rdfs:subClassOf bim:InformationModel .
+
+bim:ProjectTeam a owl:Class ;
+    rdfs:subClassOf bim:Actor .
+
+bim:Software a owl:Class ;
+    rdfs:subClassOf bim:Technology .
+
+bim:SpecificInformationProductionMethodsAndProcedures a owl:Class ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:compliesWith a owl:ObjectProperty .
+
+bim:facilitates a owl:ObjectProperty ;
+    rdfs:domain bim:Actor,
+        bim:Technology ;
+    rdfs:range [ a owl:Restriction ;
+            owl:onProperty bim:facilitates ;
+            owl:someValuesFrom bim:Process ] .
+
+bim:hasLocation a owl:DatatypeProperty ;
+    rdfs:domain bim:Project ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasProjectDetail .
+
+bim:hasProcessInformation a owl:DatatypeProperty ;
+    rdfs:comment "Activities.Limitedtoinformationmanagementactivitiesatthemoment" .
+
+bim:hasProjectCode a owl:DatatypeProperty ;
+    rdfs:comment "Asinglecommonprojectidentifiershouldbedefinedattheinitiationoftheproject.Itshouldbeindependentandrecognizablydistinctfromanyindividualorganization'sinternaljobnumberandbefixedwithintheprojectinformationstandard.Itisrecommendedthatthecodefortheprojectfieldbebetween02and06charactersinlength.",
+        """NOTE1Therearenostandardcodesfortheprojectfield.
+NOTE2Aprojectcanbedividedintosub-projects.
+NOTE3Whereaprojectinvolvesseveralelementsoroneelementwithseveralphases,eachelementorphasecanbeassignedanidentifier.""" ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasResponsibility a owl:ObjectProperty ;
+    rdfs:domain bim:Roles ;
+    rdfs:range [ a owl:Restriction ;
+            owl:onProperty bim:hasResponsibility ;
+            owl:someValuesFrom bim:DeliveryTeam ] .
+
+bim:hasRole a owl:DatatypeProperty ;
+    rdfs:comment """Auniqueidentifiershouldbedefinedforeachroleontheprojectthatanorganizationisassignedandfixedwithintheprojectinformationstandard.Itisrecommendedthatthecodefortherolefieldbe01or02charactersinlength.
+
+Thefollowingstandardcodesshouldapply.
+Aarchitect
+Bbuildingsurveyor
+Ccivilengineer
+Ddrainage,highwaysengineer
+Eelectricalengineer
+Ffacilitiesmanager
+
+Ggeographicalandlandsurveyor
+Hheatingandventilationdesigner(deprecated)
+Iinteriordesigner
+Kclient
+Llandscapearchitect
+Mmechanicalengineer
+Ppublichealthengineer
+Qquantitysurveyor
+
+Sstructuralengineer
+Ttownandcountryplanner
+Wcontractor
+Xsubcontractor
+Yspecialistdesigner
+Zgeneral(non-disciplinary)
+
+NOTEThislistcanbeexpandedwithtwocharacterproject-specificcodes.""" ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasType a owl:DatatypeProperty ;
+    rdfs:comment "Auniqueidentifiershouldbedefinedforeachtypeofinformation,toidentifythetypeofinformationheldwithintheinformationcontainer,andfixedwithintheprojectinformationstandard.Itisrecommendedthatthecodeforthetypefieldbe02charactersinlength.",
+        """Thefollowingstandardcodesshouldapply.
+AFanimationfile(ofamodel)
+BQbillofquantities
+CAcalculations
+CMcombinedmodel(combinedmultidisciplinemodel)
+
+COcorrespondence
+CPcostplan
+CRclashrendition
+DBdatabase
+DRdrawingrendition
+FNfilenote
+HShealthandsafety
+IEinformationexchangefile
+M22Dmodel
+M33Dmodel
+MIminutes/actionnotes
+
+MRmodelrenditionforotherrenditions,e.g.thermalanalysis,etc.
+MSmethodstatement
+PPpresentation
+PRprogramme
+RDroomdatasheet
+RIrequestforinformation
+RPreport
+SAscheduleofaccommodation
+SHschedule
+
+SNsnagginglist
+SPspecification
+SUsurvey
+VSvisualization
+
+
+NOTEThislistcanbeexpandedwithproject-specificcodes.""" ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasVolume a owl:DatatypeProperty ;
+    rdfs:comment """Auniqueidentifiershouldbedefinedforeachvolume/systemandfixedwithintheprojectinformationstandard.Itisrecommendedthatthecodeforthevolume/systemfieldbe02charactersinlength.
+
+Thefollowingstandardcodesshouldapply.
+ZZ:allvolumes/systems
+XX:novolume/systemapplicable""" ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:isCheckedBy a owl:ObjectProperty ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range [ a owl:Restriction ;
+            owl:onProperty bim:isCheckedBy ;
+            owl:someValuesFrom bim:DeliveryTeam ] .
+
+bim:produces a owl:ObjectProperty ;
+    rdfs:domain bim:Process ;
+    rdfs:range bim:InformationContainer .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/format> a swrl:Variable .
+
+dcp:AuthorisedPassport a owl:Class ;
+    rdfs:label "authorised passport" ;
+    rdfs:comment "Specimen passport that has completed the review/acceptance workflow (mirrors BIMStandards AuthorisedInformationContainer). Inferred by rule r-3dcp-1." ;
+    rdfs:subClassOf dcp:S_Passport .
+
+dcp:FS_EnvConditions a owl:Class ;
+    rdfs:label "Fresh specimen environmental conditions"@en ;
+    dcterms:source "Article Tables 1–3 and final class hierarchy" ;
+    rdfs:comment "Environmental conditions during production."@en ;
+    rdfs:subClassOf dcp:F_Specimen .
+
+dcp:HWP3R_RailTrackSystem a owl:Class ;
+    rdfs:label "HWP3R RailTrackSystem"@en ;
+    dcterms:source "Article Tables 1–3 and final class hierarchy" ;
+    rdfs:comment "Rail-track-mounted robotic arm."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWP3RT_AlignmentTolerance ;
+            owl:someValuesFrom xsd:float ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWP3RT_AxisSpeed ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasSynchronizationDelay ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWP3RT_TrackLength ;
+            owl:someValuesFrom xsd:integer ],
+        dcp:HWP3_RoboticArmManipulator .
+
+dcp:HWPM a owl:DatatypeProperty .
+
+dcp:InkB_Admix_01 a dcp:Ink_Admixtures,
+        owl:NamedIndividual ;
+    dcp:hasAdmixtureType dcp:AT_Superplasticizer_PCE ;
+    dcp:hasPCE_Dosage 1.2e+00 .
+
+dcp:InkB_Admix_02 a dcp:Ink_Admixtures,
+        owl:NamedIndividual ;
+    dcp:hasAdmixtureType dcp:AT_VMA_Cellulose ;
+    dcp:hasVMA_Dosage 1.5e-01 .
+
+dcp:InkB_Cement_01 a dcp:Ink_Cement,
+        owl:NamedIndividual ;
+    dcp:hasCementType dcp:CT_OPC_TypeI_II ;
+    dcp:hasMaxAggregateSize 4e+00 .
+
+dcp:InkP_Powder a owl:Class ;
+    rdfs:subClassOf dcp:Ink_Formulation_Preset .
+
+dcp:Ink_Formulation a owl:Class ;
+    rdfs:label "ink formulation" ;
+    rdfs:comment "Printing-ink formulation record. Aligned with BIMStandards: an ink formulation is an information container deliverable." ;
+    rdfs:subClassOf bim:InformationContainer,
+        dcp:Ink .
+
+dcp:IoTEnabledHardware a owl:Class ;
+    rdfs:label "IoT-enabled hardware" ;
+    rdfs:comment "Production or testing hardware equipped with IoT connectivity. Inferred by rule r-3dcp-3." .
+
+dcp:PrintabilityCompliant a owl:Class ;
+    rdfs:label "printability compliant" ;
+    rdfs:comment "Printability/buildability profile meeting the acceptance threshold. Inferred by rule r-3dcp-2 (threshold illustrative, to be set per project/EIR)." ;
+    rdfs:subClassOf dcp:InkR_PrintabilityBuildability .
+
+dcp:TestingProcess a owl:Class ;
+    rdfs:label "testing process" ;
+    rdfs:comment "A testing event performed on a fresh or hardened specimen with testing hardware (HWT), producing test data that feed the Specimen Passport." ;
+    rdfs:subClassOf bim:Process .
+
+dcp:hasBuildabilityScore a owl:DatatypeProperty ;
+    rdfs:comment "mm/minorindex.Layerstackingstabilityunderself-weight(ASTMF3392)." ;
+    rdfs:domain dcp:InkR_PrintabilityBuildability ;
+    rdfs:range xsd:double .
+
+dcp:hasHWP3C_LiftingCapacity a owl:DatatypeProperty ;
+    rdfs:comment "kg" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWP3C_Span a owl:DatatypeProperty ;
+    rdfs:comment "m" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWP3C_SwayCompensation a owl:DatatypeProperty ;
+    rdfs:comment "boolean" ;
+    rdfs:range xsd:boolean .
+
+dcp:hasHWP3C_TravelSpeed a owl:DatatypeProperty ;
+    rdfs:comment "mm/s" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWP3G_MaxSpeed a owl:DatatypeProperty ;
+    rdfs:comment "mm/s" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWP3G_Payload a owl:DatatypeProperty ;
+    rdfs:comment "kg" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWP3G_WorkspaceVolume a owl:DatatypeProperty ;
+    rdfs:comment "m³" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWP3RT_AlignmentTolerance a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:range xsd:float .
+
+dcp:hasHWP3RT_AxisSpeed a owl:DatatypeProperty ;
+    rdfs:comment "mm/s" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWP3RT_TrackLength a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWP3R_DOF a owl:DatatypeProperty ;
+    rdfs:comment "count" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWP3R_MaxPayload a owl:DatatypeProperty ;
+    rdfs:comment "kg" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWP3R_Reach a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWP3R_Repeatability a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:range xsd:float .
+
+dcp:hasHWPEM_IndependentFlowControl a owl:DatatypeProperty ;
+    rdfs:comment "%" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWPEM_NozzleCount a owl:DatatypeProperty ;
+    rdfs:comment "count" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWPEM_NozzleSpacing a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWPEO_CompactionForce a owl:DatatypeProperty ;
+    rdfs:comment "N" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWPEO_NozzleInnerDiameter a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWPEO_NozzleShape a owl:DatatypeProperty ;
+    rdfs:comment "string" ;
+    rdfs:range xsd:string .
+
+dcp:hasHWPEP_BackpressureStability a owl:DatatypeProperty ;
+    rdfs:comment "bar" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWPEP_ChamberPressure a owl:DatatypeProperty ;
+    rdfs:comment "bar" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWPEP_FlowControlAccuracy a owl:DatatypeProperty ;
+    rdfs:comment "%" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWPEP_NozzleGeometry a owl:DatatypeProperty ;
+    rdfs:comment "string" ;
+    rdfs:range xsd:string .
+
+dcp:hasHWPEV_Amplitude a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWPEV_VibrationFrequency a owl:DatatypeProperty ;
+    rdfs:comment "Hz" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWPMCC_RotorSpeed a owl:DatatypeProperty ;
+    rdfs:comment "rpm" ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf dcp:HWPM_CounterCurrent .
+
+dcp:hasHWPMC_ShearRate a owl:DatatypeProperty ;
+    rdfs:comment "1/s" ;
+    rdfs:range xsd:float .
+
+dcp:hasHWPMP_Power a owl:DatatypeProperty ;
+    rdfs:comment "W" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWPMT_MoistureControlAccuracy a owl:DatatypeProperty ;
+    rdfs:comment "%" ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf dcp:HWPM_TwinShaftContinuous .
+
+dcp:hasHWPMT_ResidenceTime a owl:DatatypeProperty ;
+    rdfs:comment "s" ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf dcp:HWPM_TwinShaftContinuous .
+
+dcp:hasHWPMT_ThroughputRate a owl:DatatypeProperty ;
+    rdfs:comment "kg/h" ;
+    rdfs:range xsd:float ;
+    rdfs:subPropertyOf dcp:HWPM_TwinShaftContinuous .
+
+dcp:hasHWPPA_BackflowRisk a owl:DatatypeProperty ;
+    rdfs:comment "%" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWPPA_ScrewPitch a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:range xsd:float .
+
+dcp:hasHWPPPC_PulsationIndex a owl:DatatypeProperty ;
+    rdfs:comment "%" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWPPPC_StatorMaterial a owl:DatatypeProperty ;
+    rdfs:comment "string" ;
+    rdfs:range xsd:string .
+
+dcp:hasHWPPPe_ScutionLift a owl:DatatypeProperty ;
+    rdfs:comment "m" ;
+    rdfs:range xsd:float .
+
+dcp:hasHWPPPe_TubeMaterial a owl:DatatypeProperty ;
+    rdfs:comment "string" ;
+    rdfs:range xsd:string .
+
+dcp:hasHWPPPi_DutyCycle a owl:DatatypeProperty ;
+    rdfs:comment "%" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWPPPi_StrokeLength a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWPP_FlowRate a owl:DatatypeProperty ;
+    rdfs:comment "L/min" ;
+    rdfs:range xsd:float ;
+    rdfs:subPropertyOf dcp:HWPP .
+
+dcp:hasHWTF_CrackWidthMeasurement a owl:DatatypeProperty ;
+    rdfs:comment "µm" ;
+    rdfs:domain dcp:HWTF_ServoHydraulic ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTF_DeflectionMeasurement a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:domain dcp:HWTF_ServoHydraulic ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTF_DropFrequency a owl:DatatypeProperty ;
+    rdfs:comment "Hz" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTF_DropHeight a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTF_LoadingNoseRadius a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:domain dcp:HWTF_ServoHydraulic ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTF_PostPeakControl a owl:DatatypeProperty ;
+    rdfs:domain dcp:HWTF_ServoHydraulic ;
+    rdfs:range xsd:boolean .
+
+dcp:hasHWTF_SpanLength a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:domain dcp:HWTF_ServoHydraulic ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTF_TableDiameter a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTPE_CrossheadSpeedRange a owl:DatatypeProperty ;
+    rdfs:comment "mm/min" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTPE_EnergyAbsorption a owl:DatatypeProperty ;
+    rdfs:comment "J" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTPE_MaturityMeasurement a owl:DatatypeProperty ;
+    rdfs:comment "°C·h" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTPE_MinimumSpecimenSize a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTPE_NonDestructiveMode a owl:DatatypeProperty ;
+    rdfs:comment "boolean" ;
+    rdfs:range xsd:boolean .
+
+dcp:hasHWTPE_PositionControlAccuracy a owl:DatatypeProperty ;
+    rdfs:comment "µm" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTPE_RealTimeStrengthPrediction a owl:DatatypeProperty ;
+    rdfs:comment "boolean" ;
+    rdfs:range xsd:boolean .
+
+dcp:hasHWTPU_EnvironmentalChamber a owl:DatatypeProperty ;
+    rdfs:comment "boolean" ;
+    rdfs:range xsd:boolean .
+
+dcp:hasHWTPU_FixtureCompatibility a owl:DatatypeProperty ;
+    rdfs:comment "string" ;
+    rdfs:range xsd:string .
+
+dcp:hasHWTPU_MultiSpecimenCapacity a owl:DatatypeProperty ;
+    rdfs:comment "count" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTPU_TestModes a owl:DatatypeProperty ;
+    rdfs:comment "string" ;
+    rdfs:range xsd:string .
+
+dcp:hasHWTP_DataAcquisitionRate a owl:DatatypeProperty ;
+    rdfs:comment "Hz" ;
+    rdfs:domain dcp:HWTP_ServoHydraulic ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTP_DisplacementResolution a owl:DatatypeProperty ;
+    rdfs:comment "µm" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTP_LoadFrameStiffness a owl:DatatypeProperty ;
+    rdfs:comment "kN/mm" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTP_LoadIncrement a owl:DatatypeProperty ;
+    rdfs:comment "N" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTP_LoadingRateControl a owl:DatatypeProperty ;
+    rdfs:comment "mm/minorMPa/s" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTP_NeedleArea a owl:DatatypeProperty ;
+    rdfs:comment "mm²" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTP_PenetrationDepth a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTP_PenetrationResistance a owl:DatatypeProperty ;
+    rdfs:comment "MPa" ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTRC_BagleyCorrection a owl:DatatypeProperty ;
+    rdfs:comment "boolean" ;
+    rdfs:domain dcp:HWTR_Capillary ;
+    rdfs:range xsd:boolean .
+
+dcp:hasHWTRC_CapillaryDiameter a owl:DatatypeProperty ;
+    rdfs:comment "mm" ;
+    rdfs:domain dcp:HWTR_Capillary ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTRC_L_D_Ratio a owl:DatatypeProperty ;
+    rdfs:comment "ratio" ;
+    rdfs:domain dcp:HWTR_Capillary ;
+    rdfs:range xsd:float .
+
+dcp:hasHWTRI_CalibrationDrift a owl:DatatypeProperty ;
+    rdfs:comment "%/month" ;
+    rdfs:domain dcp:HWTR_Inline ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTRI_CleaningCycleTime a owl:DatatypeProperty ;
+    rdfs:comment "s" ;
+    rdfs:domain dcp:HWTR_Inline ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTRI_ProcessIntegration a owl:DatatypeProperty ;
+    rdfs:comment "string" ;
+    rdfs:domain dcp:HWTR_Inline ;
+    rdfs:range xsd:string .
+
+dcp:hasHWTRI_SamplingFrequency a owl:DatatypeProperty ;
+    rdfs:comment "Hz" ;
+    rdfs:domain dcp:HWTR_Inline ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTRR_DataSamplingRate a owl:DatatypeProperty ;
+    rdfs:comment "Hz" ;
+    rdfs:domain dcp:HWTR_Rotational ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTRR_ShearRateRange a owl:DatatypeProperty ;
+    rdfs:comment "1/s" ;
+    rdfs:domain dcp:HWTR_Rotational ;
+    rdfs:range xsd:float .
+
+dcp:hasHWTRR_TestGeometry a owl:DatatypeProperty ;
+    rdfs:comment "String" ;
+    rdfs:domain dcp:HWTR_Rotational ;
+    rdfs:range xsd:string .
+
+dcp:hasHWTRR_ThixotropyMeasurement a owl:DatatypeProperty ;
+    rdfs:comment "Boolean" ;
+    rdfs:domain dcp:HWTR_Rotational ;
+    rdfs:range xsd:boolean .
+
+dcp:hasHWTS_T50Time a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "s" ;
+    rdfs:range xsd:integer .
+
+dcp:usesHWP_Extruder a owl:ObjectProperty ;
+    rdfs:range dcp:HWP_Extruder ;
+    rdfs:subPropertyOf bim:facilitatedBy .
+
+owl:topObjectProperty rdfs:domain bim:InformationContainer ;
+    rdfs:range bim:CommonDataEnvironment .
+
+swrlb:stringConcat a swrl:Builtin .
+
+bim:5.2_InvitationToTender a owl:Class ;
+    rdfs:subClassOf bim:Process .
+
+bim:5.5_Mobilization a owl:Class ;
+    rdfs:subClassOf bim:Process .
+
+bim:AppointingPartyEIR a owl:Class ;
+    rdfs:subClassOf bim:InformationRequirement .
+
+bim:InformationDeliveryPlans a owl:Class ;
+    rdfs:comment "Aninformationdeliveryplanshouldbedefinedforthewholeprojectorfortheshortandmediumtermofassetmanagementaccordingtothescheduleandappointmentoftheparties.Incomplexsituations,thiscanbegeneratedbymergingthedeliveryplansforeachprojectorassetmanagementtask.",
+        """Planningforinformationdeliveryistheresponsibilityofeachleadappointedpartyandappointedparty.Plansshouldbeformulatedinresponsetotheinformationrequirementssetoutbytheappointingpartyandshouldreflectthescopeoftheappointmentwithintheoverallassetlifecycle.Eachinformationdeliveryplanshouldstate:
+—howinformationwillmeettherequirementsdefinedintheAIRorEIR;
+—wheninformationisgoingtobedelivered,initiallywithrespecttoprojectstagesorassetmanagementmilestonesandlaterwithrespecttoactualdeliverydates;
+—howinformationisgoingtobedelivered;—howinformationisgoingtobecoordinatedwithinformationfromotherrelevantappointedparties;—whatinformationisgoingtobedelivered;—whoisgoingtoberesponsiblefordeliveringtheinformation;and—whotheintendedrecipientoftheinformationwillbe.""" ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:LevelOfInformationNeed a owl:Class ;
+    rdfs:comment "Thelevelofinformationneedofeachinformationdeliverableshouldbedeterminedaccordingtoitspurpose.Thisshouldincludetheappropriatedeterminationofquality,quantityandgranularityofinformation.Thisisreferredtoasitslevelofinformationneedandthiscanvaryfromdeliverabletodeliverable.",
+        """frameworkwhichdefinestheextentandgranularityofinformation(3.3.1)
+Note1toentry:Onepurposeofdefiningthelevelofinformationneedistopreventdeliveryoftoomuchinformation.""" ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ThirdPartyHostManagerOrSupportProjectsCDE a owl:Class ;
+    rdfs:comment "EntityororganisationprovidingtheCDEasaservice" ;
+    rdfs:subClassOf bim:DeliveryTeam .
+
+bim:hasNumber a owl:DatatypeProperty ;
+    rdfs:comment """Asequentialnumbershouldbeassignedtoeachinformationcontainerwhenitisoneofaseries,notdistinguishedbyanyotherofthefields.Thenumberingforstandardcodingshouldbefixedwithintheprojectinformationstandardanditisrecommendedthatitbebetween04and06integernumericdigitsinlength.
+
+NOTELeadingzerosshouldbeusedandcareshouldbetakennottoembodyinformationthatispresentinotherfields.""" ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:positiveInteger ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasOriginator a owl:DatatypeProperty ;
+    rdfs:comment "Auniqueidentifiershouldbedefinedforeachorganizationonjoiningtheproject,toidentifytheorganizationresponsibleforproducingtheinformationwithinthecontainer,andfixedwithintheprojectinformationstandard.Itisrecommendedthatthecodefortheoriginatorfieldbebetween03and06charactersinlength.",
+        "Note1:Whereaprojectinvolvesseveralelementsoroneelementwithseveralphases,eachelementorphasecanbeassignedanidentifier." ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:isDeliveredBy a owl:ObjectProperty ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range bim:Actor .
+
+dcp:HWPM_TwinShaftContinuous a owl:DatatypeProperty ;
+    rdfs:subPropertyOf dcp:HWPM .
+
+dcp:HWT_Rheometer a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( dcp:HWTR_Capillary dcp:HWTR_Inline dcp:HWTR_Rotational ) ] ;
+            owl:onProperty dcp:hasHWTR_Type ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasBrand ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasIoT ;
+            owl:someValuesFrom xsd:boolean ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasModel ;
+            owl:someValuesFrom xsd:string ],
+        dcp:HWT .
+
+dcp:H_Specimen a owl:Class ;
+    rdfs:subClassOf dcp:3dcp-mpp .
+
+dcp:InkW_01 a dcp:Ink_Water,
+        owl:NamedIndividual ;
+    dcp:hasWaterType dcp:WT_Potable .
+
+dcp:hasHWPE_Type a owl:ObjectProperty ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( dcp:HWPE_MultiNozzle dcp:HWPE_OpenNozzle dcp:HWPE_Pressurized dcp:HWPE_Vibratory ) ] .
+
+dcp:hasHWPM_Type a owl:ObjectProperty ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( dcp:HMPM_CounterCurrent dcp:HMPM_TwinShaftContinuous dcp:HWPM_Colloidal dcp:HWPM_Planetary ) ] .
+
+dcp:hasHWPP_Type a owl:ObjectProperty ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( dcp:HWPP_Auger dcp:HWPP_Peristaltic dcp:HWPP_Piston dcp:HWPP_ProgressiveCavity ) ] .
+
+bim:AuthorisedInformationContainer_LAP a owl:Class ;
+    rdfs:subClassOf bim:AuthorisedInformationContainer .
+
+bim:BIMCompliant a owl:Class ;
+    rdfs:comment "BIMStage2maturityisalsodefinedas\"BIMaccordingtotheISO19650series\".Thisiswhereamixtureofmanualandautomatedinformationmanagementprocessesareusedtogeneratingafederatedinformationmodel.Theinformationmodelincludesallinformationcontainersdeliveredbytaskteamsinrelationtotheassetorproject." ;
+    rdfs:subClassOf bim:Project ;
+    owl:equivalentClass bim:BIM_Stage_2 .
+
+bim:EIRCompliant a owl:Class ;
+    rdfs:subClassOf bim:InformationRequirement .
+
+bim:InformationManager a owl:Class ;
+    rdfs:comment """3.3.12informationcontainer
+namedpersistentsetofinformation(3.3.1)retrievablefromwithinafile,systemorapplicationstoragehierarchy""",
+        """7.2Assetinformationmanagementfunctions
+Thecomplexityofassetinformationmanagementfunctionsshouldreflectthescaleandcomplexityoftheassetorportfolioofassetsbeingmanaged.Itisimportantthatfunctionsareassignedatalltimesduringtheassetlifecycle.However,giventhelong-termnatureofassetmanagementitisalmostcertainthatfunctionswillbefulfilledbyasuccessionoforganizationsorindividuals.Itisthereforeimportantthatsuccessionplanningisproperlyaddressedintheinformationmanagementprocess.
+Inrelationtoassets,assetinformationmanagementcanbeassignedtooneormoreindividualsfromtheappointingparty’sstaff.AssetinformationmanagementinvolvesleadershipinvalidatinginformationsuppliedfromeachappointedpartyandleadershipinauthorizingitforinclusionintheAIM.Thefunctionofassetinformationmanagementshouldbeassignedfromtheearlieststageofassetmanagement.
+Attheendofanyproject,thekeyinformationtobehandedovershouldincludeinformationrequiredforoperationandmaintenanceoftheasset.ThereforeassetinformationmanagementshouldbeinvolvedinallstagesofprojectdeliveryasdefinedinTable1.""" ;
+    rdfs:subClassOf bim:DeliveryTeam .
+
+bim:OrganizationalInformationRequirementsOIR a owl:Class ;
+    rdfs:comment """OIRexplaintheinformationneededtoanswerorinformhigh-levelstrategicobjectiveswithintheappointingparty.Theserequirementscanariseforavarietyofreasons,including:
+—strategicbusinessoperation;—strategicassetmanagement;—portfolioplanning;—regulatoryduties;or—policy-making.""",
+        "informationrequirements(3.3.2)inrelationtoorganizationalobjectives" ;
+    rdfs:subClassOf bim:InformationRequirement .
+
+bim:TechnologyOrganisation a owl:Class ;
+    rdfs:comment "Anorganisationprovidinghardware/softwareasaoneofforasaservice" ;
+    rdfs:subClassOf bim:Actor .
+
+bim:hasPeopleInformation a owl:DatatypeProperty .
+
+bim:hasProfessionalIndemnityInsuranceProperty a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+bim:hasTechnologyCharacteristics a owl:DatatypeProperty .
+
+bim:submits a owl:ObjectProperty ;
+    rdfs:domain bim:Actor ;
+    rdfs:range bim:InformationContainer .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/FT> a swrl:Variable .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/OT> a swrl:Variable .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/a> a swrl:Variable .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/b> a swrl:Variable .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/d> a swrl:Variable .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/deliverable> a swrl:Variable .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/e> a swrl:Variable .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/f> a swrl:Variable .
+
+dcp:HWP a owl:Class ;
+    rdfs:subClassOf bim:Hardware,
+        dcp:3dcp-mpp .
+
+dcp:HWT_Press a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( dcp:HWTP_EarlyAge dcp:HWTP_Electromechanical dcp:HWTP_ServoHydraulic dcp:HWTP_UniversalTesting ) ] ;
+            owl:onProperty dcp:hasHWTP_Type ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasBrand ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasIoT ;
+            owl:someValuesFrom xsd:boolean ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasModel ;
+            owl:someValuesFrom xsd:string ],
+        dcp:HWT .
+
+dcp:Ink_Components a owl:Class ;
+    rdfs:subClassOf dcp:Ink .
+
+dcp:Ink_Reinforcement a owl:Class ;
+    rdfs:label "Ink Reinforcement"@en ;
+    dcterms:source "Article Tables 1–3 and final class hierarchy" ;
+    rdfs:comment "Reinforcement component bound to an ink."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasReinforcementType ;
+            owl:someValuesFrom dcp:RT_ReinforcementType ],
+        dcp:3dcp-mpp .
+
+dcp:Ink_Rheology a owl:Class ;
+    rdfs:subClassOf dcp:Ink .
+
+dcp:hasCapacity a owl:DatatypeProperty ;
+    rdfs:label "has capacity" ;
+    rdfs:comment "Generic property consolidating the per-equipment duplicates: hasHWPMCC_Capacity, hasHWPMP_Capacity." ;
+    rdfs:range xsd:integer .
+
+dcp:hasHWTP_Type a owl:ObjectProperty ;
+    rdfs:comment """Typeofpress:
+-ServoHydraulic
+-Electromechanical
+-UniversalTesting
+-EarlyAge""" ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( dcp:HWTP_EarlyAge dcp:HWTP_Electromechanical dcp:HWTP_ServoHydraulic dcp:HWTP_UniversalTesting ) ] .
+
+dcp:hasMaxPressure a owl:DatatypeProperty ;
+    rdfs:label "has max pressure" ;
+    rdfs:comment "Generic property consolidating the per-equipment duplicates: hasHWPPPC_MaxPressure, hasHWPPPi_MaxPressure." ;
+    rdfs:range xsd:integer .
+
+dcp:hasSynchronizationDelay a owl:DatatypeProperty ;
+    rdfs:label "has synchronization delay" ;
+    rdfs:comment "Generic property consolidating the per-equipment duplicates: hasHWP3RT_SynchronizationDelay, hasHWPEM_SynchronizationDelay." ;
+    rdfs:range xsd:integer .
+
+dcp:hasUniformityIndex a owl:DatatypeProperty ;
+    rdfs:label "has uniformity index" ;
+    rdfs:comment "Generic property consolidating the per-equipment duplicates: hasHWPMCC_UniformityIndex, hasHWPMP_UniformityIndex." ;
+    rdfs:range xsd:integer .
+
+dcp:usesHWP_3dPrinter a owl:ObjectProperty ;
+    rdfs:range dcp:HWP_3dPrinter ;
+    rdfs:subPropertyOf bim:facilitatedBy .
+
+dcp:v_h a swrl:Variable .
+
+dcp:v_s a swrl:Variable .
+
+bim:5.7_InformationModelDelivery a owl:Class ;
+    rdfs:subClassOf bim:Process .
+
+bim:TaskTeam a owl:Class ;
+    rdfs:comment "individualsassembledtoperformaspecifictask" ;
+    rdfs:subClassOf bim:DeliveryTeam .
+
+bim:hasFinancialAndCoverageProperties a owl:DatatypeProperty ;
+    rdfs:subPropertyOf bim:hasProfessionalIndemnityInsuranceProperty .
+
+bim:hasRiskAndComplianceProperties a owl:DatatypeProperty ;
+    rdfs:subPropertyOf bim:hasProfessionalIndemnityInsuranceProperty .
+
+bim:reviews a owl:ObjectProperty ;
+    rdfs:domain bim:Actor ;
+    rdfs:range bim:InformationContainer .
+
+dcp:CT_CementType a owl:Class ;
+    rdfs:subClassOf dcp:Ink_Components .
+
+dcp:F_Specimen a owl:Class ;
+    rdfs:subClassOf dcp:3dcp-mpp .
+
+dcp:HWP_Pump a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasModel ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( dcp:HWPP_Auger dcp:HWPP_Peristaltic dcp:HWPP_Piston dcp:HWPP_ProgressiveCavity ) ] ;
+            owl:onProperty dcp:hasHWPP_Type ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasBrand ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPP_FlowRate ;
+            owl:someValuesFrom xsd:float ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasIoT ;
+            owl:someValuesFrom xsd:boolean ],
+        dcp:HWP .
+
+dcp:Ink_Water a owl:Class ;
+    rdfs:subClassOf dcp:Ink .
+
+dcp:WT_WaterType a owl:Class ;
+    rdfs:subClassOf dcp:Ink_Components .
+
+dcp:hasHWP3_Type a owl:ObjectProperty ;
+    rdfs:comment """Typeof3dPrinter:
+-Gantrymanipulator
+-Roboticarmmanipulator
+-Cranebasedmanipulator
+
+Incaseofroboticarmmanipulator:
+-Railtracksystem""" ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( dcp:HWP3_CraneBasedManipulator dcp:HWP3_GantryManipulator dcp:HWP3_RoboticArmManipulator ) ] .
+
+bim:AppointedParty a owl:Class ;
+    rdfs:comment """providerofinformation(3.3.1)concerningworks,goodsorservices
+Note1toentry:Aleadappointedpartyshouldbeidentifiedforeachdeliveryteam(3.2.6)butthiscanbethesameorganizationasoneofthetaskteams(3.2.7).
+Note2toentry:Thistermisusedwhetherornotthereisaformalwrittenappointment(3.2.2)inplace.""" ;
+    rdfs:subClassOf bim:DeliveryTeam .
+
+bim:AssetInformationRequirementsAIR a owl:Class ;
+    rdfs:comment "AIRsetoutmanagerial,commercialandtechnicalaspectsofproducingassetinformation.Themanagerialandcommercialaspectsshouldincludetheinformationstandardandtheproductionmethodsandprocedurestobeimplementedbythedeliveryteam." ;
+    rdfs:subClassOf bim:InformationRequirement .
+
+bim:AuthorisedInformationContainer a owl:Class ;
+    rdfs:subClassOf bim:InformationModel .
+
+bim:BIMExecutionPlan a owl:Class ;
+    rdfs:comment "Thepre-appointmentBIMexecutionplanfocusesonthedeliveryteam’sproposedapproachtoinformationmanagementandtheircapabilityandcapacitytomanageinformation.",
+        "planthatexplainshowtheinformationmanagementaspectsoftheappointmentwillbecarriedoutbythedeliveryteam" ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ExchangeInformationRequirementsEIR a owl:Class ;
+    rdfs:comment """EIRsetoutmanagerial,commercialandtechnicalaspectsofproducingprojectinformation.Themanagerialandcommercialaspectsshouldincludetheinformationstandardandtheproductionmethodsandprocedurestobeimplementedbythedeliveryteam.
+ThetechnicalaspectsoftheEIRshouldspecifythosedetailedpiecesofinformationneededtoanswerthePIR.Theserequirementsshouldbeexpressedinsuchawaythattheycanbeincorporatedintoproject-relatedappointments.EIRshouldnormallyalignwithtriggereventsrepresentingthecompletionofsomeorallprojectstages.""",
+        "informationrequirements(3.3.2)inrelationtoanappointment(3.2.2)" ;
+    rdfs:subClassOf bim:InformationRequirement .
+
+bim:MasterInformationDeliveryPlanMIDP a owl:Class ;
+    rdfs:comment "planincorporatingallrelevanttaskinformationdeliveryplans" ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ProjectInformationRequirementsPIR a owl:Class ;
+    rdfs:comment "PIRexplaintheinformationneededtoanswerorinformhigh-levelstrategicobjectiveswithintheappointingpartyinrelationtoaparticularbuiltassetproject.PIRareidentifiedfromboththeprojectmanagementprocessandtheassetmanagementprocess.",
+        "informationrequirements(3.3.2)inrelationtothedeliveryofanasset(3.2.8)" ;
+    rdfs:subClassOf bim:InformationRequirement .
+
+bim:hasFileType a owl:DatatypeProperty ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasGeneralProperties a owl:DatatypeProperty ;
+    rdfs:subPropertyOf bim:hasProfessionalIndemnityInsuranceProperty .
+
+bim:hasInformationContainerName a owl:DatatypeProperty ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+bim:hasStatusCode a owl:DatatypeProperty ;
+    rdfs:comment "EachinformationcontainermanagedthroughtheCDEshouldhavemetadataincluding:1.arevisioncode,inaccordancewithanagreedstandardforexampleIEC82045-1;and2.astatuscode,showingthepermitteduse(s)ofinformation.",
+        "statuscodemeta-datadescribingthesuitabilityofthecontentofaninformationcontainer(3.3.12)" ;
+    rdfs:domain bim:InformationContainer ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasInformationContainerDetail .
+
+dcp:HWP_Mixer a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( dcp:HMPM_CounterCurrent dcp:HMPM_TwinShaftContinuous dcp:HWPM_Colloidal dcp:HWPM_Planetary ) ] ;
+            owl:onProperty dcp:hasHWPM_Type ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasBrand ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasIoT ;
+            owl:someValuesFrom xsd:boolean ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasModel ;
+            owl:someValuesFrom xsd:string ],
+        dcp:HWP .
+
+dcp:InkR_Workability a owl:Class ;
+    rdfs:subClassOf dcp:Ink_Rheology .
+
+dcp:Ink_Admixtures a owl:Class ;
+    rdfs:label "Ink Admixtures"@en ;
+    dcterms:source "Article Tables 1–3 and final class hierarchy" ;
+    rdfs:comment "Admixture component bound to an ink."@en ;
+    rdfs:subClassOf dcp:Ink_Formulation_Bespoke .
+
+dcp:Ink_Cement a owl:Class ;
+    rdfs:label "Ink Cement"@en ;
+    dcterms:source "Article Tables 1–3 and final class hierarchy" ;
+    rdfs:comment "Cement component bound to an ink."@en ;
+    rdfs:subClassOf dcp:Ink_Formulation_Bespoke .
+
+dcp:RT_ReinforcementType a owl:Class ;
+    rdfs:label "RT ReinforcementType"@en ;
+    dcterms:source "Article Tables 1–3 and final class hierarchy" ;
+    rdfs:comment "Reinforcement characterisation for chips or fibres."@en ;
+    rdfs:subClassOf dcp:Ink_Components .
+
+dcp:S_Passport a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasInkReference ;
+            owl:someValuesFrom dcp:Ink ],
+        bim:InformationContainer,
+        dcp:3dcp-mpp .
+
+dcp:hasMaxLoadCapacity a owl:DatatypeProperty ;
+    rdfs:label "has max load capacity" ;
+    rdfs:comment "Generic property consolidating the per-equipment duplicates: hasHWTF_MaxLoadCapacity, hasHWTPE_MaxLoadCapacity, hasHWTP_MaxLoadCapacity." ;
+    rdfs:range xsd:integer .
+
+dcp:hasMixingTime a owl:DatatypeProperty ;
+    rdfs:label "has mixing time" ;
+    rdfs:comment "Generic property consolidating the per-equipment duplicates: hasHWPMCC_MixingTime, hasHWPMC_MixingTime, hasHWPMP_MixingTime." ;
+    rdfs:range xsd:integer .
+
+dcp:v_p a swrl:Variable .
+
+dcp:v_r a swrl:Variable .
+
+bim:5.3_TenderResponse a owl:Class ;
+    rdfs:subClassOf bim:Process .
+
+bim:InformationRequirement a owl:Class ;
+    rdfs:comment "specificationforwhat,when,howandforwhominformation(3.3.1)istobeproduced" ;
+    rdfs:subClassOf bim:InformationContainer .
+
+bim:ReviewAndAcceptInformationModel a owl:Class ;
+    rdfs:subClassOf bim:5.7_InformationModelDelivery .
+
+bim:facilitatedBy a owl:ObjectProperty ;
+    rdfs:domain bim:Process ;
+    rdfs:range [ a owl:Restriction ;
+            owl:onProperty bim:facilitatedBy ;
+            owl:someValuesFrom bim:Technology ] .
+
+bim:hasProjectDetail a owl:DatatypeProperty .
+
+dcp:AT_AdmixtureType a owl:Class ;
+    rdfs:subClassOf dcp:Ink_Components .
+
+dcp:HMPM_CounterCurrent a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasMixingTime ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPMCC_RotorSpeed ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasUniformityIndex ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasCapacity ;
+            owl:someValuesFrom xsd:integer ],
+        dcp:HWP_Mixer .
+
+dcp:HMPM_TwinShaftContinuous a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPMT_MoistureControlAccuracy ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPMT_ResidenceTime ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPMT_ThroughputRate ;
+            owl:someValuesFrom xsd:float ],
+        dcp:HWP_Mixer .
+
+dcp:HWP3_CraneBasedManipulator a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWP3C_LiftingCapacity ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWP3C_Span ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWP3C_SwayCompensation ;
+            owl:someValuesFrom xsd:boolean ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWP3C_TravelSpeed ;
+            owl:someValuesFrom xsd:integer ],
+        dcp:HWP_3dPrinter .
+
+dcp:HWP3_GantryManipulator a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWP3G_MaxSpeed ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWP3G_Payload ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWP3G_PositionalAccuracy ;
+            owl:someValuesFrom xsd:float ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWP3G_WorkspaceVolume ;
+            owl:someValuesFrom xsd:integer ],
+        dcp:HWP_3dPrinter .
+
+dcp:HWPE_MultiNozzle a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPEM_IndependentFlowControl ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPEM_NozzleCount ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPEM_NozzleSpacing ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasSynchronizationDelay ;
+            owl:someValuesFrom xsd:integer ],
+        dcp:HWP_Extruder .
+
+dcp:HWPE_OpenNozzle a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPEO_CompactionForce ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPEO_NozzleInnerDiameter ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPEO_NozzleShape ;
+            owl:someValuesFrom xsd:string ],
+        dcp:HWP_Extruder .
+
+dcp:HWPE_Pressurized a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPEP_BackpressureStability ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPEP_ChamberPressure ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPEP_FlowControlAccuracy ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPEP_NozzleGeometry ;
+            owl:someValuesFrom xsd:string ],
+        dcp:HWP_Extruder .
+
+dcp:HWPE_Vibratory a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPEV_Amplitude ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPEV_ContactPressure ;
+            owl:someValuesFrom xsd:float ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPEV_DepositionRate ;
+            owl:someValuesFrom xsd:float ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPEV_VibrationFrequency ;
+            owl:someValuesFrom xsd:integer ],
+        dcp:HWP_Extruder .
+
+dcp:HWPM_Colloidal a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPMC_DischargeRate ;
+            owl:someValuesFrom xsd:float ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasMixingTime ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPMC_ShearRate ;
+            owl:someValuesFrom xsd:float ],
+        dcp:HWP_Mixer .
+
+dcp:HWPM_Planetary a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasCapacity ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasMixingTime ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPMP_Power ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasUniformityIndex ;
+            owl:someValuesFrom xsd:integer ],
+        dcp:HWP_Mixer .
+
+dcp:HWPP_Auger a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPPA_BackflowRisk ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPPA_ScrewPitch ;
+            owl:someValuesFrom xsd:float ],
+        dcp:HWP_Pump .
+
+dcp:HWPP_Peristaltic a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPPPe_ScutionLift ;
+            owl:someValuesFrom xsd:float ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPPPe_TubeMaterial ;
+            owl:someValuesFrom xsd:string ],
+        dcp:HWP_Pump .
+
+dcp:HWPP_Piston a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPPPi_DutyCycle ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasMaxPressure ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPPPi_StrokeLength ;
+            owl:someValuesFrom xsd:integer ],
+        dcp:HWP_Pump .
+
+dcp:HWPP_ProgressiveCavity a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasMaxPressure ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPPPC_PulsationIndex ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWPPPC_StatorMaterial ;
+            owl:someValuesFrom xsd:string ],
+        dcp:HWP_Pump .
+
+dcp:HWP_3dPrinter a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( dcp:HWP3_CraneBasedManipulator dcp:HWP3_GantryManipulator dcp:HWP3_RoboticArmManipulator ) ] ;
+            owl:onProperty dcp:hasHWP3_Type ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasBrand ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasIoT ;
+            owl:someValuesFrom xsd:boolean ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasModel ;
+            owl:someValuesFrom xsd:string ],
+        dcp:HWP .
+
+dcp:HWT a owl:Class ;
+    rdfs:subClassOf bim:Hardware,
+        dcp:3dcp-mpp .
+
+dcp:HWTP_EarlyAge a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTPE_MaturityMeasurement ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTPE_MinimumSpecimenSize ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTPE_NonDestructiveMode ;
+            owl:someValuesFrom xsd:boolean ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTPE_RealTimeStrengthPrediction ;
+            owl:someValuesFrom xsd:boolean ],
+        dcp:HWT_Press .
+
+dcp:HWTP_Electromechanical a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTPE_CrossheadSpeedRange ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTPE_EnergyAbsorption ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasMaxLoadCapacity ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTPE_PositionControlAccuracy ;
+            owl:someValuesFrom xsd:integer ],
+        dcp:HWT_Press .
+
+dcp:HWTP_UniversalTesting a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTPU_EnvironmentalChamber ;
+            owl:someValuesFrom xsd:boolean ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTPU_FixtureCompatibility ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTPU_MultiSpecimenCapacity ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTPU_TestModes ;
+            owl:someValuesFrom xsd:string ],
+        dcp:HWT_Press .
+
+dcp:InkR_Rheological a owl:Class ;
+    rdfs:subClassOf dcp:Ink_Rheology .
+
+dcp:InkR_Stability a owl:Class ;
+    rdfs:subClassOf dcp:Ink_Rheology .
+
+dcp:Ink_Formulation_Preset a owl:Class ;
+    rdfs:subClassOf dcp:Ink_Formulation .
+
+bim:AppointingParty a owl:Class ;
+    rdfs:comment """receiverofinformation(3.3.1)concerningworks,goodsorservicesfromaleadappointedparty(3.2.3)
+Note1toentry:Insomecountriestheappointingpartycanbetermedclient(3.2.5),owneroremployerbuttheappointingpartyisnotlimitedtothesefunctions.""" ;
+    rdfs:subClassOf bim:ProjectTeam .
+
+bim:CommonDataEnvironment a owl:Class ;
+    rdfs:comment "Note1toentry:ACDEworkflowdescribestheprocessestobeusedandaCDEsolutioncanprovidethetechnologytosupportthoseprocesses.",
+        "agreedsourceofinformation(3.3.1)foranygivenprojectorasset(3.2.8),forcollecting,managinganddisseminatingeachinformationcontainer(3.3.12)throughamanagedprocess",
+        """eachinformationcontainertohaveauniqueID,baseduponanagreedanddocumentedconventioncomprisedoffieldsseparatedbyadelimiter;
+b)eachfieldtobeassignedavaluefromanagreedanddocumentedcodificationstandard;c)eachinformationcontainertohavethefollowingattributesassigned:—status(suitability);—revision;—classification(inaccordancewiththeframeworkdefinedinISO12006-2);d)theabilityforinformationcontainerstotransitionbetweenstates;
+e)therecordingofthenameofuseranddatewheninformationcontainerrevisionstransitionbetweeneachstate;and
+f)controlledaccessataninformationcontainerlevel.""" ;
+    rdfs:subClassOf bim:Software .
+
+bim:alignsWith a owl:ObjectProperty .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/SC> a swrl:Variable .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/TT> a swrl:Variable .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/eir> a swrl:Variable .
+
+dcp:3dcp-mpp a owl:Class .
+
+dcp:HWP3_RoboticArmManipulator a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass dcp:HWP3R_RailTrackSystem ;
+            owl:onProperty dcp:hasHWP3_Type ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWP3R_DOF ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWP3R_MaxPayload ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWP3R_Reach ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWP3R_Repeatability ;
+            owl:someValuesFrom xsd:float ],
+        dcp:HWP_3dPrinter .
+
+dcp:Ink_Formulation_Bespoke a owl:Class ;
+    rdfs:subClassOf dcp:Ink_Formulation ;
+    owl:disjointWith dcp:Ink_Formulation_Preset .
+
+bim:5.4_Appointment a owl:Class ;
+    rdfs:subClassOf bim:Process .
+
+dcp:HWP_Extruder a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom [ a owl:Class ;
+                    owl:unionOf ( dcp:HWPE_MultiNozzle dcp:HWPE_OpenNozzle dcp:HWPE_Pressurized dcp:HWPE_Vibratory ) ] ;
+            owl:onProperty dcp:hasHWPE_Type ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasBrand ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasIoT ;
+            owl:someValuesFrom xsd:boolean ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasModel ;
+            owl:someValuesFrom xsd:string ],
+        dcp:HWP .
+
+dcp:HWTP_ServoHydraulic a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTP_DataAcquisitionRate ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTP_DisplacementResolution ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTP_LoadFrameStiffness ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTP_LoadingRateControl ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasMaxLoadCapacity ;
+            owl:someValuesFrom xsd:integer ],
+        dcp:HWT_Press .
+
+dcp:hasHWTF_Type a owl:ObjectProperty ;
+    rdfs:comment """TypeofFlexometer:
+-Servohydraulic
+
+(expandwithnewtypes)""" ;
+    rdfs:range dcp:HWTF_ServoHydraulic ;
+    rdfs:subPropertyOf dcp:HWT_Flexometer .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/c> a swrl:Variable .
+
+bim:5.6_CollaborativeProductionOfInformation a owl:Class ;
+    rdfs:subClassOf bim:Process .
+
+bim:Technology a owl:Class ;
+    rdfs:comment "Hardware/SoftwareusedtofacilitateInformationproductionandmanagement" ;
+    rdfs:subClassOf owl:Thing .
+
+bim:5.1_AssessmentAndNeed a owl:Class ;
+    rdfs:subClassOf bim:Process .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/LAP> a swrl:Variable .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/k> a swrl:Variable .
+
+dcp:hasBrand a owl:DatatypeProperty ;
+    rdfs:label "has brand" ;
+    rdfs:comment "Generic property consolidating the per-equipment duplicates: hasHWP3_Brand, hasHWPE_Brand, hasHWPM_Brand, hasHWPP_Brand, hasHWTF_Brand, hasHWTP_Brand, hasHWTR_Brand." ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bim:hasManufacturer .
+
+dcp:hasModel a owl:DatatypeProperty ;
+    rdfs:label "has model" ;
+    rdfs:comment "Generic property consolidating the per-equipment duplicates: hasHWP3_Model, hasHWPE_Model, hasHWPM_Model, hasHWPP_Model, hasHWTF_Model, hasHWTP_Model, hasHWTR_Model." ;
+    rdfs:range xsd:string .
+
+dcp:HWTF_ServoHydraulic a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTF_CrackWidthMeasurement ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTF_DeflectionMeasurement ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTF_LoadingNoseRadius ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasMaxLoadCapacity ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTF_PostPeakControl ;
+            owl:someValuesFrom xsd:boolean ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTF_SpanLength ;
+            owl:someValuesFrom xsd:integer ],
+        dcp:HWT_Flex .
+
+dcp:HWTR_Capillary a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTRC_BagleyCorrection ;
+            owl:someValuesFrom xsd:boolean ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTRC_CapillaryDiameter ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTRC_L_D_Ratio ;
+            owl:someValuesFrom xsd:float ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTRC_PressureDrop ;
+            owl:someValuesFrom xsd:float ],
+        dcp:HWT_Rheometer .
+
+dcp:HWTR_Inline a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTRI_CalibrationDrift ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTRI_CleaningCycleTime ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTRI_ProcessIntegration ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTRI_SamplingFrequency ;
+            owl:someValuesFrom xsd:integer ],
+        dcp:HWT_Rheometer .
+
+dcp:hasIoT a owl:DatatypeProperty ;
+    rdfs:label "has io t" ;
+    rdfs:comment "Generic property consolidating the per-equipment duplicates: hasHWP3_IoT, hasHWPE_IoT, hasHWPM_IoT, hasHWPP_IoT, hasHWTF_IoT, hasHWTP_IoT, hasHWTR_IoT." ;
+    rdfs:range xsd:boolean .
+
+dcp:hasHWTR_Type a owl:ObjectProperty ;
+    rdfs:comment """TypeofRheometer:
+-Rotational
+-Capillary
+-Inline""" ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( dcp:HWTR_Capillary dcp:HWTR_Inline dcp:HWTR_Rotational ) ] .
+
+bim:DeliveryTeam a owl:Class ;
+    rdfs:comment "Adeliveryteamcanbeanysize,fromonepersoncarryingoutallthenecessaryfunctionsthroughtocomplex,multi-layeredtaskteams(3.2.7).Thesizeandstructureofeachdeliveryteamareinresponsetothescaleandcomplexityoftheassetmanagementorprojectdeliveryactivities.",
+        """Note2toentry:Multipledeliveryteamscanbeappointedsimultaneouslyand/orsequentiallyinconnectionwithasingleassetorproject,inresponsetothescaleandcomplexityoftheassetmanagementorprojectdeliveryactivities.
+
+Note3toentry:Adeliveryteamcanconsistofmultipletaskteamsfromwithintheleadappointedparty’sorganizationandanyappointedparties.""",
+        "Note4toentry:Adeliveryteamcanbeassembledbytheappointingparty(3.2.4)ratherthantheleadappointedparty.",
+        "appointingpartyandalldeliveryteams",
+        """leadappointedparty(3.2.3)andtheirappointedparties
+Note1toentry:Adeliveryteamcanbeanysize,fromonepersoncarryingoutallthenecessaryfunctionsthroughtocomplex,multi-layeredtaskteams(3.2.7).Thesizeandstructureofeachdeliveryteamareinresponsetothescaleandcomplexityoftheassetmanagementorprojectdeliveryactivities.
+Note2toentry:Multipledeliveryteamscanbeappointedsimultaneouslyand/orsequentiallyinconnectionwithasingleassetorproject,inresponsetothescaleandcomplexityoftheassetmanagementorprojectdeliveryactivities.
+Note3toentry:Adeliveryteamcanconsistofmultipletaskteamsfromwithintheleadappointedparty’sorganizationandanyappointedparties.""" ;
+    rdfs:subClassOf bim:ProjectTeam .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> a swrl:Variable .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> a swrl:Variable .
+
+dcp:InkR_PrintabilityBuildability a owl:Class ;
+    rdfs:subClassOf dcp:Ink_Rheology .
+
+bim:LeadAppointedParty a owl:Class ;
+    rdfs:comment "Aleadappointedpartyshouldbeidentifiedforeachdeliveryteam(3.2.6)butthiscanbethesameorganizationasoneofthetaskteams(3.2.7).",
+        "providerofinformation(3.3.1)concerningworks,goodsorservices" ;
+    rdfs:subClassOf bim:DeliveryTeam .
+
+dcp:HWTR_Rotational a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTRR_DataSamplingRate ;
+            owl:someValuesFrom xsd:integer ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTRR_ShearRateRange ;
+            owl:someValuesFrom xsd:float ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTRR_TemperatureControl ;
+            owl:someValuesFrom xsd:float ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTRR_TestGeometry ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTRR_ThixotropyMeasurement ;
+            owl:someValuesFrom xsd:boolean ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasHWTRR_TorqueResolution ;
+            owl:someValuesFrom xsd:float ],
+        dcp:HWT_Rheometer .
+
+dcp:Ink a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty dcp:hasInk_Printability ;
+            owl:someValuesFrom dcp:InkR_PrintabilityBuildability ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:usesInk_Admixtures ;
+            owl:someValuesFrom dcp:Ink_Admixtures ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:usesInk_Cement ;
+            owl:someValuesFrom dcp:Ink_Cement ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasInkBuildability ;
+            owl:someValuesFrom dcp:InkR_PrintabilityBuildability ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:usesInk_Reinforcement ;
+            owl:someValuesFrom dcp:Ink_Reinforcement ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasInk_Workability ;
+            owl:someValuesFrom dcp:InkR_Workability ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:hasInk_Stability ;
+            owl:someValuesFrom dcp:InkR_Stability ],
+        [ a owl:Restriction ;
+            owl:onProperty dcp:usesInk_Water ;
+            owl:someValuesFrom dcp:Ink_Water ],
+        dcp:3dcp-mpp .
+
+sqwrl:select a swrl:Builtin .
+
+bim:Actor a owl:Class ;
+    rdfs:comment "Person,organizationororganizationalunitinvolvedinaconstructionprocess.Organizationalunitsinclude,butarenotlimitedto,departments,teams." ;
+    rdfs:subClassOf owl:Thing ;
+    owl:equivalentClass bim:Agent .
+
+bim:Roles a owl:Class ;
+    rdfs:comment "",
+        "ProjectTeamroles" ;
+    rdfs:subClassOf bim:Actor .
+
+bim:Process a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+bim:ProfessionalIndemnityInsurance a owl:Class .
+
+bim:hasInformationContainerDetail a owl:DatatypeProperty ;
+    rdfs:comment """Information:
+
+reinterpretablerepresentationofdatainaformalizedmannersuitableforcommunication,interpretationorprocessing""",
+        """Note1toentry:Structuredinformationcontainersincludegeometricalmodels,schedulesanddatabases.Unstructuredinformationcontainersincludedocumentation,videoclipsandsoundrecordings.
+Note2toentry:Persistentinformationexistsoveratimescalelongenoughforittohavetobemanaged,i.e.thisexcludestransientinformationsuchasinternetsearchresults.
+Note3toentry:Namingofaninformationcontainershouldbeaccordingtoanagreednamingconvention.""",
+        """namedpersistentsetofinformation(3.3.1)retrievablefromwithinafile,systemorapplicationstoragehierarchyEXAMPLE
+sub-setofaninformationfilesuchasachapterorsection,layerorsymbol.Includingsub-directory,informationfile(includingmodel,document,table,schedule),ordistinct""" ;
+    rdfs:domain bim:InformationContainer .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> a swrl:Variable .
+
+bim:Project a owl:Class .
+
+bim:InformationModel a owl:Class ;
+    rdfs:comment """BIMuseofashareddigitalrepresentationofabuiltasset(3.2.8)tofacilitatedesign,constructionandoperationprocessestoformareliablebasisfordecisions
+Note1toentry:Builtassetsinclude,butarenotlimitedto,buildings,bridges,roads,processplants.""",
+        "setofstructuredandunstructuredinformationcontainers(3.3.12)" ;
+    rdfs:subClassOf bim:InformationContainer .
+
+<http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> a swrl:Variable .
+
+bim:InformationContainer a owl:Class ;
+    rdfs:comment "Astoreofprojectinformationindigitalform(textual,geometric,etc.)" ;
+    rdfs:subClassOf owl:Thing .
+
+xsd:integer rdfs:comment "boolean" .
+
+[] a owl:Class ;
+    owl:unionOf ( dcp:Ink_Formulation_Bespoke dcp:Ink_Formulation_Preset ) .
+
+[] a owl:Class ;
+    owl:unionOf ( dcp:HWP3_CraneBasedManipulator dcp:HWP3_GantryManipulator dcp:HWP3_RoboticArmManipulator ) .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPEO_NozzleShape ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPEP_BackpressureStability ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPEP_ChamberPressure ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPEP_FlowControlAccuracy ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPEP_NozzleGeometry ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPEV_Amplitude ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPEV_VibrationFrequency ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasMixingTime ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPMC_ShearRate ;
+    owl:someValuesFrom xsd:float .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasCapacity ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasMixingTime ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPMP_Power ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasUniformityIndex ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPPA_BackflowRisk ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPPA_ScrewPitch ;
+    owl:someValuesFrom xsd:float .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPPPe_ScutionLift ;
+    owl:someValuesFrom xsd:float .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPPPe_TubeMaterial ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPPPi_DutyCycle ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasMaxPressure ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPPPi_StrokeLength ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasMaxPressure ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPPPC_PulsationIndex ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPPPC_StatorMaterial ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:allValuesFrom [ a owl:Class ;
+            owl:unionOf ( dcp:HWP3_CraneBasedManipulator dcp:HWP3_GantryManipulator dcp:HWP3_RoboticArmManipulator ) ] ;
+    owl:onProperty dcp:hasHWP3_Type .
+
+[] a owl:Class ;
+    owl:unionOf ( dcp:HWP3_CraneBasedManipulator dcp:HWP3_GantryManipulator dcp:HWP3_RoboticArmManipulator ) .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasBrand ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasIoT ;
+    owl:someValuesFrom xsd:boolean .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasModel ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:allValuesFrom [ a owl:Class ;
+            owl:unionOf ( dcp:HWPE_MultiNozzle dcp:HWPE_OpenNozzle dcp:HWPE_Pressurized dcp:HWPE_Vibratory ) ] ;
+    owl:onProperty dcp:hasHWPE_Type .
+
+[] a owl:Class ;
+    owl:unionOf ( dcp:HWPE_MultiNozzle dcp:HWPE_OpenNozzle dcp:HWPE_Pressurized dcp:HWPE_Vibratory ) .
+
+[] a owl:Restriction ;
+    owl:allValuesFrom [ a owl:Class ;
+            owl:unionOf ( dcp:HWPE_MultiNozzle dcp:HWPE_OpenNozzle dcp:HWPE_Pressurized dcp:HWPE_Vibratory ) ] ;
+    owl:onProperty dcp:hasHWPE_Type .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasBrand ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasIoT ;
+    owl:someValuesFrom xsd:boolean .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasModel ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:allValuesFrom [ a owl:Class ;
+            owl:unionOf ( dcp:HMPM_CounterCurrent dcp:HMPM_TwinShaftContinuous dcp:HWPM_Colloidal dcp:HWPM_Planetary ) ] ;
+    owl:onProperty dcp:hasHWPM_Type .
+
+[] a owl:Class ;
+    owl:unionOf ( dcp:HMPM_CounterCurrent dcp:HMPM_TwinShaftContinuous dcp:HWPM_Colloidal dcp:HWPM_Planetary ) .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasBrand ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Class ;
+    owl:unionOf ( dcp:HWPE_MultiNozzle dcp:HWPE_OpenNozzle dcp:HWPE_Pressurized dcp:HWPE_Vibratory ) .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasIoT ;
+    owl:someValuesFrom xsd:boolean .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasModel ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:allValuesFrom [ a owl:Class ;
+            owl:unionOf ( dcp:HWPP_Auger dcp:HWPP_Peristaltic dcp:HWPP_Piston dcp:HWPP_ProgressiveCavity ) ] ;
+    owl:onProperty dcp:hasHWPP_Type .
+
+[] a owl:Class ;
+    owl:unionOf ( dcp:HWPP_Auger dcp:HWPP_Peristaltic dcp:HWPP_Piston dcp:HWPP_ProgressiveCavity ) .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasBrand ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPP_FlowRate ;
+    owl:someValuesFrom xsd:float .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasIoT ;
+    owl:someValuesFrom xsd:boolean .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasModel ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTF_CrackWidthMeasurement ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTF_DeflectionMeasurement ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTF_LoadingNoseRadius ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasMaxLoadCapacity ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTF_PostPeakControl ;
+    owl:someValuesFrom xsd:boolean .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTF_SpanLength ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTPE_MaturityMeasurement ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTPE_MinimumSpecimenSize ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTPE_NonDestructiveMode ;
+    owl:someValuesFrom xsd:boolean .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTPE_RealTimeStrengthPrediction ;
+    owl:someValuesFrom xsd:boolean .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTPE_CrossheadSpeedRange ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTPE_EnergyAbsorption ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasMaxLoadCapacity ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTPE_PositionControlAccuracy ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTP_DataAcquisitionRate ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTP_DisplacementResolution ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTP_LoadFrameStiffness ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTP_LoadingRateControl ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasMaxLoadCapacity ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTPU_EnvironmentalChamber ;
+    owl:someValuesFrom xsd:boolean .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTPU_FixtureCompatibility ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTPU_MultiSpecimenCapacity ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTPU_TestModes ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTRC_BagleyCorrection ;
+    owl:someValuesFrom xsd:boolean .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTRC_CapillaryDiameter ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTRC_L_D_Ratio ;
+    owl:someValuesFrom xsd:float .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTRI_CalibrationDrift ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTRI_CleaningCycleTime ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTRI_ProcessIntegration ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTRI_SamplingFrequency ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTRR_DataSamplingRate ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTRR_ShearRateRange ;
+    owl:someValuesFrom xsd:float .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTRR_TestGeometry ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTRR_ThixotropyMeasurement ;
+    owl:someValuesFrom xsd:boolean .
+
+[] a owl:Restriction ;
+    owl:allValuesFrom dcp:HWTF_ServoHydraulic ;
+    owl:onProperty dcp:hasHWTF_Type .
+
+[] a owl:Restriction ;
+    owl:allValuesFrom [ a owl:Class ;
+            owl:unionOf ( dcp:HMPM_CounterCurrent dcp:HMPM_TwinShaftContinuous dcp:HWPM_Colloidal dcp:HWPM_Planetary ) ] ;
+    owl:onProperty dcp:hasHWPM_Type .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasBrand ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasIoT ;
+    owl:someValuesFrom xsd:boolean .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasModel ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTF_DropFrequency ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTF_DropHeight ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTF_TableDiameter ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTP_LoadIncrement ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTP_NeedleArea ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTP_PenetrationDepth ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTP_PenetrationResistance ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Class ;
+    owl:unionOf ( dcp:HMPM_CounterCurrent dcp:HMPM_TwinShaftContinuous dcp:HWPM_Colloidal dcp:HWPM_Planetary ) .
+
+[] a owl:Restriction ;
+    owl:allValuesFrom [ a owl:Class ;
+            owl:unionOf ( dcp:HWTP_EarlyAge dcp:HWTP_Electromechanical dcp:HWTP_ServoHydraulic dcp:HWTP_UniversalTesting ) ] ;
+    owl:onProperty dcp:hasHWTP_Type .
+
+[] a owl:Class ;
+    owl:unionOf ( dcp:HWTP_EarlyAge dcp:HWTP_Electromechanical dcp:HWTP_ServoHydraulic dcp:HWTP_UniversalTesting ) .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasBrand ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasIoT ;
+    owl:someValuesFrom xsd:boolean .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasModel ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:allValuesFrom [ a owl:Class ;
+            owl:unionOf ( dcp:HWTR_Capillary dcp:HWTR_Inline dcp:HWTR_Rotational ) ] ;
+    owl:onProperty dcp:hasHWTR_Type .
+
+[] a owl:Class ;
+    owl:unionOf ( dcp:HWTR_Capillary dcp:HWTR_Inline dcp:HWTR_Rotational ) .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasBrand ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasIoT ;
+    owl:someValuesFrom xsd:boolean .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasModel ;
+    owl:someValuesFrom xsd:string .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTS_T50Time ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:usesHWP_3dPrinter ;
+    owl:someValuesFrom dcp:HWP_3dPrinter .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:usesHWP_Extruder ;
+    owl:someValuesFrom dcp:HWP_Extruder .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( dcp:HMPM_CounterCurrent dcp:HMPM_TwinShaftContinuous dcp:HWPM_Colloidal dcp:HWPM_Planetary ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( dcp:HWP3_CraneBasedManipulator dcp:HWP3_GantryManipulator dcp:HWP3_RoboticArmManipulator ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( dcp:HWPE_MultiNozzle dcp:HWPE_OpenNozzle dcp:HWPE_Pressurized dcp:HWPE_Vibratory ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( dcp:HWPP_Auger dcp:HWPP_Peristaltic dcp:HWPP_Piston dcp:HWPP_ProgressiveCavity ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( dcp:HWTP_EarlyAge dcp:HWTP_Electromechanical dcp:HWTP_ServoHydraulic dcp:HWTP_UniversalTesting ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( dcp:HWTR_Capillary dcp:HWTR_Inline dcp:HWTR_Rotational ) .
+
+[] a owl:Restriction ;
+    owl:allValuesFrom [ a owl:Class ;
+            owl:unionOf ( dcp:HWPP_Auger dcp:HWPP_Peristaltic dcp:HWPP_Piston dcp:HWPP_ProgressiveCavity ) ] ;
+    owl:onProperty dcp:hasHWPP_Type .
+
+[] a owl:Class ;
+    owl:unionOf ( dcp:HWPP_Auger dcp:HWPP_Peristaltic dcp:HWPP_Piston dcp:HWPP_ProgressiveCavity ) .
+
+[] a owl:Restriction ;
+    owl:allValuesFrom dcp:HWTF_ServoHydraulic ;
+    owl:onProperty dcp:hasHWTF_Type .
+
+[] a owl:Restriction ;
+    owl:allValuesFrom [ a owl:Class ;
+            owl:unionOf ( dcp:HWTP_EarlyAge dcp:HWTP_Electromechanical dcp:HWTP_ServoHydraulic dcp:HWTP_UniversalTesting ) ] ;
+    owl:onProperty dcp:hasHWTP_Type .
+
+[] a owl:Class ;
+    owl:unionOf ( dcp:HWTP_EarlyAge dcp:HWTP_Electromechanical dcp:HWTP_ServoHydraulic dcp:HWTP_UniversalTesting ) .
+
+[] a owl:Restriction ;
+    owl:allValuesFrom [ a owl:Class ;
+            owl:unionOf ( dcp:HWTR_Capillary dcp:HWTR_Inline dcp:HWTR_Rotational ) ] ;
+    owl:onProperty dcp:hasHWTR_Type .
+
+[] a owl:Class ;
+    owl:unionOf ( dcp:InkR_PrintabilityBuildability dcp:InkR_Rheological dcp:InkR_Stability dcp:InkR_Workability ) .
+
+[] a owl:Class ;
+    owl:unionOf ( dcp:HWTR_Capillary dcp:HWTR_Inline dcp:HWTR_Rotational ) .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:usesHWP_3dPrinter ;
+    owl:someValuesFrom dcp:HWP_3dPrinter .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:usesHWP_3dPrinter ;
+    owl:someValuesFrom dcp:HWP_Extruder .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:usesHWP_Mixer ;
+    owl:someValuesFrom dcp:HWP_Mixer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:usesHWP_Pump ;
+    owl:someValuesFrom dcp:HWP_Extruder .
+
+[] a owl:Restriction ;
+    owl:allValuesFrom dcp:F_Specimen ;
+    owl:onProperty dcp:usesInk .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTF_Type ;
+    owl:someValuesFrom dcp:HWTF_ServoHydraulic .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTF_Type ;
+    owl:someValuesFrom dcp:HWTF_ServoHydraulic .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTF_Type ;
+    owl:someValuesFrom dcp:HWTF_ServoHydraulic .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTF_Type ;
+    owl:someValuesFrom dcp:HWTF_ServoHydraulic .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTF_Type ;
+    owl:someValuesFrom dcp:HWTF_ServoHydraulic .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTF_Type ;
+    owl:someValuesFrom dcp:HWTF_ServoHydraulic .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTP_Type ;
+    owl:someValuesFrom dcp:HWTP_ServoHydraulic .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTR_Type ;
+    owl:someValuesFrom dcp:HWTR_Capillary .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTR_Type ;
+    owl:someValuesFrom dcp:HWTR_Capillary .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTR_Type ;
+    owl:someValuesFrom dcp:HWTR_Capillary .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTR_Type ;
+    owl:someValuesFrom dcp:HWTR_Capillary .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTR_Type ;
+    owl:someValuesFrom dcp:HWTR_Inline .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTR_Type ;
+    owl:someValuesFrom dcp:HWTR_Inline .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTR_Type ;
+    owl:someValuesFrom dcp:HWTR_Inline .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTR_Type ;
+    owl:someValuesFrom dcp:HWTR_Inline .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTR_Type ;
+    owl:someValuesFrom dcp:HWTR_Rotational .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTR_Type ;
+    owl:someValuesFrom dcp:HWTR_Rotational .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTR_Type ;
+    owl:someValuesFrom dcp:HWTR_Rotational .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTR_Type ;
+    owl:someValuesFrom dcp:HWTR_Rotational .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTR_Type ;
+    owl:someValuesFrom dcp:HWTR_Rotational .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWTR_Type ;
+    owl:someValuesFrom dcp:HWTR_Rotational .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasCapacity ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasMixingTime ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPMCC_RotorSpeed ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasUniformityIndex ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPMT_MoistureControlAccuracy ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPMT_ResidenceTime ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPMT_ThroughputRate ;
+    owl:someValuesFrom xsd:float .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWP3C_LiftingCapacity ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWP3C_Span ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWP3C_SwayCompensation ;
+    owl:someValuesFrom xsd:boolean .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWP3C_TravelSpeed ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWP3G_MaxSpeed ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWP3G_Payload ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWP3G_WorkspaceVolume ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWP3RT_AlignmentTolerance ;
+    owl:someValuesFrom xsd:float .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWP3RT_AxisSpeed ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasSynchronizationDelay ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWP3RT_TrackLength ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+    owl:onClass dcp:HWP3R_RailTrackSystem ;
+    owl:onProperty dcp:hasHWP3_Type .
+
+[] a owl:Restriction ;
+    owl:allValuesFrom [ a owl:Class ;
+            owl:unionOf ( dcp:HWP3_CraneBasedManipulator dcp:HWP3_GantryManipulator dcp:HWP3_RoboticArmManipulator ) ] ;
+    owl:onProperty dcp:hasHWP3_Type .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWP3R_DOF ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWP3R_MaxPayload ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWP3R_Reach ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWP3R_Repeatability ;
+    owl:someValuesFrom xsd:float .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPEM_IndependentFlowControl ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPEM_NozzleCount ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPEM_NozzleSpacing ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasSynchronizationDelay ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPEO_CompactionForce ;
+    owl:someValuesFrom xsd:integer .
+
+[] a owl:Restriction ;
+    owl:onProperty dcp:hasHWPEO_NozzleInnerDiameter ;
+    owl:someValuesFrom xsd:integer .
+
+[] a swrl:Imp ;
+    rdfs:label "r-3dcp-1" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "A Specimen Passport carrying ISO 19650 status code A1 (accepted) is an AuthorisedPassport. Mirrors BIMStandards rules r-1/r-19 (review-and-accept inference)." ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 dcp:v_p ;
+                swrl:classPredicate dcp:S_Passport ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 dcp:v_p ;
+                swrl:argument2 "A1" ;
+                swrl:propertyPredicate bim:hasStatusCode ] ) ;
+    swrl:head ( [ a swrl:ClassAtom ;
+                swrl:argument1 dcp:v_p ;
+                swrl:classPredicate dcp:AuthorisedPassport ] ) .
+
+[] a swrl:Imp ;
+    rdfs:label "r-3dcp-2" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "A printability/buildability profile whose buildability score meets the threshold is PrintabilityCompliant. Threshold 0.7 is illustrative; set per project via the EIR / AcceptanceCriteriaForEachInformationRequirement. Mirrors BIMStandards rule r-10 (EIRCompliant)." ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 dcp:v_r ;
+                swrl:classPredicate dcp:InkR_PrintabilityBuildability ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 dcp:v_r ;
+                swrl:argument2 dcp:v_s ;
+                swrl:propertyPredicate dcp:hasBuildabilityScore ] [ a swrl:BuiltinAtom ;
+                swrl:arguments ( dcp:v_s 7e-01 ) ;
+                swrl:builtin swrlb:greaterThanOrEqual ] ) ;
+    swrl:head ( [ a swrl:ClassAtom ;
+                swrl:argument1 dcp:v_r ;
+                swrl:classPredicate dcp:PrintabilityCompliant ] ) .
+
+[] a swrl:Imp ;
+    rdfs:label "r-3dcp-3" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "Hardware with IoT connectivity is classified as IoTEnabledHardware (candidate node for digital-twin sensor streams)." ;
+    swrl:body ( [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 dcp:v_h ;
+                swrl:argument2 true ;
+                swrl:propertyPredicate dcp:hasIoT ] ) ;
+    swrl:head ( [ a swrl:ClassAtom ;
+                swrl:argument1 dcp:v_h ;
+                swrl:classPredicate dcp:IoTEnabledHardware ] ) .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 dcp:v_p ;
+    swrl:classPredicate dcp:S_Passport .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 dcp:v_p ;
+    swrl:argument2 "A1" ;
+    swrl:propertyPredicate bim:hasStatusCode .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 dcp:v_p ;
+    swrl:classPredicate dcp:AuthorisedPassport .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 dcp:v_r ;
+    swrl:classPredicate dcp:InkR_PrintabilityBuildability .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 dcp:v_r ;
+    swrl:argument2 dcp:v_s ;
+    swrl:propertyPredicate dcp:hasBuildabilityScore .
+
+[] a swrl:BuiltinAtom ;
+    swrl:arguments ( dcp:v_s 7e-01 ) ;
+    swrl:builtin swrlb:greaterThanOrEqual .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 dcp:v_r ;
+    swrl:classPredicate dcp:PrintabilityCompliant .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 dcp:v_h ;
+    swrl:argument2 true ;
+    swrl:propertyPredicate dcp:hasIoT .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 dcp:v_h ;
+    swrl:classPredicate dcp:IoTEnabledHardware .
+
+[] a owl:Class ;
+    owl:unionOf ( bim:Actor bim:InformationContainer bim:Process bim:ProfessionalIndemnityInsurance bim:Project bim:Technology ) .
+
+[] a swrl:BuiltinAtom ;
+    swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ) ;
+    swrl:builtin sqwrl:select .
+
+[] a swrl:Imp ;
+    rdfs:label "r-15" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+                swrl:classPredicate bim:AuthorisedInformationContainer_LAP ] ) ;
+    swrl:head ( [ a swrl:BuiltinAtom ;
+                swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ) ;
+                swrl:builtin sqwrl:select ] ) .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+    swrl:classPredicate bim:AuthorisedInformationContainer_LAP .
+
+[] a swrl:BuiltinAtom ;
+    swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ) ;
+    swrl:builtin sqwrl:select .
+
+[] a swrl:Imp ;
+    rdfs:label "r-4" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:classPredicate bim:InformationContainer ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/SC> ;
+                swrl:propertyPredicate bim:hasStatusCode ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/FT> ;
+                swrl:propertyPredicate bim:hasFileType ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/OT> ;
+                swrl:propertyPredicate bim:hasOriginator ] ) ;
+    swrl:head ( [ a swrl:BuiltinAtom ;
+                swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/SC> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/FT> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/OT> ) ;
+                swrl:builtin sqwrl:select ] ) .
+
+[] a owl:Restriction ;
+    owl:onProperty bim:facilitatedBy ;
+    owl:someValuesFrom bim:Technology .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/OT> ;
+    swrl:propertyPredicate bim:hasOriginator .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/FT> ;
+    swrl:propertyPredicate bim:hasFileType .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/SC> ;
+    swrl:propertyPredicate bim:hasStatusCode .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:classPredicate bim:InformationContainer .
+
+[] a swrl:BuiltinAtom ;
+    swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/SC> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/FT> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/OT> ) ;
+    swrl:builtin sqwrl:select .
+
+[] a owl:Restriction ;
+    owl:onProperty bim:facilitates ;
+    owl:someValuesFrom bim:Process .
+
+[] a swrl:Imp ;
+    rdfs:label "r-6" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:classPredicate bim:InformationContainer ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/a> ;
+                swrl:propertyPredicate bim:hasProjectCode ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/b> ;
+                swrl:propertyPredicate bim:hasVolume ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/c> ;
+                swrl:propertyPredicate bim:hasLocation ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/d> ;
+                swrl:propertyPredicate bim:hasRole ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/e> ;
+                swrl:propertyPredicate bim:hasType ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/f> ;
+                swrl:propertyPredicate bim:hasNumber ] [ a swrl:BuiltinAtom ;
+                swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/k> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/a> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/b> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/c> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/d> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/e> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/f> ) ;
+                swrl:builtin swrlb:stringConcat ] ) ;
+    swrl:head ( [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/k> ;
+                swrl:propertyPredicate bim:hasInformationContainerName ] ) .
+
+[] a swrl:BuiltinAtom ;
+    swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/k> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/a> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/b> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/c> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/d> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/e> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/f> ) ;
+    swrl:builtin swrlb:stringConcat .
+
+[] a owl:Restriction ;
+    owl:onProperty bim:hasResponsibility ;
+    owl:someValuesFrom bim:DeliveryTeam .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/f> ;
+    swrl:propertyPredicate bim:hasNumber .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/e> ;
+    swrl:propertyPredicate bim:hasType .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/d> ;
+    swrl:propertyPredicate bim:hasRole .
+
+[] a owl:Restriction ;
+    owl:onProperty bim:isCheckedBy ;
+    owl:someValuesFrom bim:DeliveryTeam .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/c> ;
+    swrl:propertyPredicate bim:hasLocation .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/b> ;
+    swrl:propertyPredicate bim:hasVolume .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/a> ;
+    swrl:propertyPredicate bim:hasProjectCode .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:classPredicate bim:InformationContainer .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/k> ;
+    swrl:propertyPredicate bim:hasInformationContainerName .
+
+[] a swrl:Imp ;
+    rdfs:label "r-3" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:classPredicate bim:InformationContainer ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/SC> ;
+                swrl:propertyPredicate bim:hasStatusCode ] ) ;
+    swrl:head ( [ a swrl:BuiltinAtom ;
+                swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/SC> ) ;
+                swrl:builtin sqwrl:select ] ) .
+
+[] a owl:Class ;
+    owl:unionOf ( bim:AppointingParty bim:InformationManager bim:LeadAppointedParty ) .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/SC> ;
+    swrl:propertyPredicate bim:hasStatusCode .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:classPredicate bim:InformationContainer .
+
+[] a swrl:BuiltinAtom ;
+    swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/SC> ) ;
+    swrl:builtin sqwrl:select .
+
+[] a swrl:Imp ;
+    rdfs:label "r-0" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:classPredicate bim:InformationModel ] ) ;
+    swrl:head ( [ a swrl:BuiltinAtom ;
+                swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ) ;
+                swrl:builtin sqwrl:select ] ) .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:classPredicate bim:InformationModel .
+
+[] a swrl:BuiltinAtom ;
+    swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ) ;
+    swrl:builtin sqwrl:select .
+
+[] a swrl:Imp ;
+    rdfs:label "r-1" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:IndividualPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/TT> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/LAP> ;
+                swrl:propertyPredicate bim:submits ] [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/TT> ;
+                swrl:classPredicate bim:TaskTeam ] [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/LAP> ;
+                swrl:classPredicate bim:LeadAppointedParty ] [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:classPredicate bim:InformationModel ] [ a swrl:IndividualPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/LAP> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:propertyPredicate bim:reviews ] ) ;
+    swrl:head ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:classPredicate bim:ReviewAndAcceptInformationModel ] ) .
+
+[] a swrl:IndividualPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/LAP> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:propertyPredicate bim:reviews .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:classPredicate bim:InformationModel .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/LAP> ;
+    swrl:classPredicate bim:LeadAppointedParty .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/TT> ;
+    swrl:classPredicate bim:TaskTeam .
+
+[] a swrl:IndividualPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/TT> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/LAP> ;
+    swrl:propertyPredicate bim:submits .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:classPredicate bim:ReviewAndAcceptInformationModel .
+
+[] a swrl:Imp ;
+    rdfs:label "r-19" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:IndividualPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/TT> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/LAP> ;
+                swrl:propertyPredicate bim:submits ] [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/TT> ;
+                swrl:classPredicate bim:TaskTeam ] [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/LAP> ;
+                swrl:classPredicate bim:LeadAppointedParty ] [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:classPredicate bim:InformationModel ] [ a swrl:IndividualPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/LAP> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:propertyPredicate bim:reviews ] ) ;
+    swrl:head ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:classPredicate bim:ReviewAndAcceptInformationModel ] ) .
+
+[] a swrl:IndividualPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/LAP> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:propertyPredicate bim:reviews .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:classPredicate bim:InformationModel .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/LAP> ;
+    swrl:classPredicate bim:LeadAppointedParty .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/TT> ;
+    swrl:classPredicate bim:TaskTeam .
+
+[] a swrl:IndividualPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/TT> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/LAP> ;
+    swrl:propertyPredicate bim:submits .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:classPredicate bim:ReviewAndAcceptInformationModel .
+
+[] a owl:Class ;
+    owl:unionOf ( bim:AppointingParty bim:InformationManager bim:LeadAppointedParty ) .
+
+[] a swrl:Imp ;
+    rdfs:label "r-0" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:classPredicate bim:InformationModel ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+                swrl:propertyPredicate bim:hasFileType ] ) ;
+    swrl:head ( [ a swrl:BuiltinAtom ;
+                swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ) ;
+                swrl:builtin sqwrl:select ] ) .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+    swrl:propertyPredicate bim:hasFileType .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:classPredicate bim:InformationModel .
+
+[] a swrl:BuiltinAtom ;
+    swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ) ;
+    swrl:builtin sqwrl:select .
+
+[] a swrl:Imp ;
+    rdfs:label "r-10" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+                swrl:classPredicate bim:InformationModel ] [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/eir> ;
+                swrl:classPredicate bim:LeadAppointedPartyEIR ] [ a swrl:IndividualPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/eir> ;
+                swrl:propertyPredicate bim:alignsWith ] ) ;
+    swrl:head ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+                swrl:classPredicate bim:EIRCompliant ] ) .
+
+[] a swrl:IndividualPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/eir> ;
+    swrl:propertyPredicate bim:alignsWith .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/eir> ;
+    swrl:classPredicate bim:LeadAppointedPartyEIR .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+    swrl:classPredicate bim:InformationModel .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+    swrl:classPredicate bim:EIRCompliant .
+
+[] a swrl:Imp ;
+    rdfs:label "r-8" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+                swrl:classPredicate bim:InformationModel ] [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/deliverable> ;
+                swrl:classPredicate bim:MasterInformationDeliveryPlanMIDP ] [ a swrl:IndividualPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/deliverable> ;
+                swrl:propertyPredicate bim:compliesWith ] ) ;
+    swrl:head ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+                swrl:classPredicate bim:ApprovedDeliverable ] ) .
+
+[] a swrl:IndividualPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/deliverable> ;
+    swrl:propertyPredicate bim:compliesWith .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/deliverable> ;
+    swrl:classPredicate bim:MasterInformationDeliveryPlanMIDP .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+    swrl:classPredicate bim:InformationModel .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+    swrl:classPredicate bim:ApprovedDeliverable .
+
+[] a swrl:Imp ;
+    rdfs:label "S1" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> ;
+                swrl:classPredicate bim:InformationModel ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/k> ;
+                swrl:propertyPredicate bim:hasInformationContainerName ] ) ;
+    swrl:head ( [ a swrl:BuiltinAtom ;
+                swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/k> ) ;
+                swrl:builtin sqwrl:select ] ) .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/k> ;
+    swrl:propertyPredicate bim:hasInformationContainerName .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> ;
+    swrl:classPredicate bim:InformationModel .
+
+[] a swrl:BuiltinAtom ;
+    swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/k> ) ;
+    swrl:builtin sqwrl:select .
+
+[] a swrl:Imp ;
+    rdfs:label "r-12" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+                swrl:classPredicate bim:MasterInformationDeliveryPlanMIDP ] [ a swrl:IndividualPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> ;
+                swrl:propertyPredicate bim:alignsWith ] ) ;
+    swrl:head ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+                swrl:classPredicate bim:AuthorisedInformationContainer ] ) .
+
+[] a swrl:IndividualPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> ;
+    swrl:propertyPredicate bim:alignsWith .
+
+[] a owl:Class ;
+    owl:unionOf ( bim:AppointedParty bim:LeadAppointedParty ) .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+    swrl:classPredicate bim:MasterInformationDeliveryPlanMIDP .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+    swrl:classPredicate bim:AuthorisedInformationContainer .
+
+[] a swrl:Imp ;
+    rdfs:label "r-14" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+                swrl:classPredicate bim:MasterInformationDeliveryPlanMIDP ] [ a swrl:IndividualPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> ;
+                swrl:propertyPredicate bim:alignsWith ] ) ;
+    swrl:head ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+                swrl:classPredicate bim:AuthorisedInformationContainer_LAP ] ) .
+
+[] a swrl:IndividualPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> ;
+    swrl:propertyPredicate bim:alignsWith .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+    swrl:classPredicate bim:MasterInformationDeliveryPlanMIDP .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+    swrl:classPredicate bim:AuthorisedInformationContainer_LAP .
+
+[] a swrl:Imp ;
+    rdfs:label "r-5" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> ;
+                swrl:classPredicate bim:Project ] [ a swrl:IndividualPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/c> ;
+                swrl:propertyPredicate bim:isDeliveredBy ] [ a swrl:BuiltinAtom ;
+                swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/c> ) ;
+                swrl:builtin sqwrl:groupBy ] ) ;
+    swrl:head ( [ a swrl:BuiltinAtom ;
+                swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/c> ) ;
+                swrl:builtin sqwrl:select ] ) .
+
+[] a swrl:BuiltinAtom ;
+    swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/c> ) ;
+    swrl:builtin sqwrl:groupBy .
+
+[] a swrl:IndividualPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/c> ;
+    swrl:propertyPredicate bim:isDeliveredBy .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> ;
+    swrl:classPredicate bim:Project .
+
+[] a swrl:BuiltinAtom ;
+    swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/p> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/c> ) ;
+    swrl:builtin sqwrl:select .
+
+[] a swrl:Imp ;
+    rdfs:label "r-2" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:classPredicate bim:ReviewAndAcceptInformationModel ] ) ;
+    swrl:head ( [ a swrl:BuiltinAtom ;
+                swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ) ;
+                swrl:builtin sqwrl:select ] ) .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:classPredicate bim:ReviewAndAcceptInformationModel .
+
+[] a swrl:BuiltinAtom ;
+    swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ) ;
+    swrl:builtin sqwrl:select .
+
+[] a swrl:Imp ;
+    rdfs:label "r-7" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/k> ;
+                swrl:propertyPredicate bim:hasInformationContainerName ] ) ;
+    swrl:head ( [ a swrl:BuiltinAtom ;
+                swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/k> ) ;
+                swrl:builtin sqwrl:select ] ) .
+
+[] a owl:Class ;
+    owl:unionOf ( bim:AppointedParty bim:DeliveryTeam bim:LeadAppointedParty bim:ThirdPartyHostManagerOrSupportProjectsCDE ) .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/k> ;
+    swrl:propertyPredicate bim:hasInformationContainerName .
+
+[] a swrl:BuiltinAtom ;
+    swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/k> ) ;
+    swrl:builtin sqwrl:select .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( bim:AppointingPartyEIR bim:AssetInformationRequirementsAIR bim:ExchangeInformationRequirementsEIR bim:OrganizationalInformationRequirementsOIR bim:ProjectInformationRequirementsPIR ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( bim:AssessTaskTeamCapabilityAndCapacity bim:CompileDeliveryTeamsTenderResponse bim:EstablishDeliveryTeamsCapabilityAndCapacity bim:EstablishDeliveryTeamsMobilizationPlan bim:EstablishDeliveryTeamsPreAppointmentBIMExecutionPlan bim:EstablishDeliveryTeamsRiskRegister bim:NominateIndividualsToUndertakeInformationManagementFunction ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( bim:CheckAvailabilityOfReferenceInformationAndSharedResources bim:GenerateInformation bim:InformationModelReview bim:ReviewInformationAndApproveForSharing bim:UndertakeQualityAssuranceCheck ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( bim:CollaborativeBIMLiabilityInsurance bim:CyberProfessionalIndemnityInsurance bim:DesignAndConstructionProfessionalIndemnityInsurance bim:DigitalTwinAndSmartBuildingProfessionalIndemnityInsurance bim:GreenBuildingSustainabilityProfessionalIndemnityInsurance bim:IntellectualPropertyProfessionalIndemnityInsurance bim:JointVentureProfessionalIndemnityInsurance bim:LatentDefectsProfessionalIndemnityInsurance bim:StandardProfessionalIndemnityInsurance bim:TechnologyAndErrorsAndOmissionsInsurance ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( bim:MobilizeInformationTechnology bim:MobilizeResources bim:TestProjectsInformationProductionMethodsAndProcedures ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( bim:ReviewAndAcceptInformationModel bim:ReviewAndAuthorizeInformationModel bim:SubmitInformationModelForAppointingPartyAcceptance bim:SubmitInformationModelForLeadAppointedPartyAuthorization ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( bim:5.4.1_ConfirmDeliveryTeamsBIMExecutionPlan bim:5.4.2_EstablishDeliveryTeamsDetailedResponsibilityMatrix bim:5.4.3_EstablishLeadAppointedPartysExchangeInformationRequirements bim:5.4.4_EstablishTaskInformationDeliveryPlan bim:5.4.5_EstablishMasterInformationDeliveryPlan bim:5.4.6_CompleteLeadAppointedPartysAppointmentDocuments bim:5.4.7_CompleteAppointedPartysAppointmentDocuments ) .
+
+[] a swrl:Imp ;
+    rdfs:label "r-9" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+                swrl:classPredicate bim:InformationModel ] [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/eir> ;
+                swrl:classPredicate bim:AppointingPartyEIR ] [ a swrl:IndividualPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/eir> ;
+                swrl:propertyPredicate bim:alignsWith ] ) ;
+    swrl:head ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+                swrl:classPredicate bim:EIRCompliant ] ) .
+
+[] a owl:Class ;
+    owl:intersectionOf ( bim:Contract bim:LeadAppointedParty ) .
+
+[] a swrl:IndividualPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/eir> ;
+    swrl:propertyPredicate bim:alignsWith .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/eir> ;
+    swrl:classPredicate bim:AppointingPartyEIR .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+    swrl:classPredicate bim:InformationModel .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/model> ;
+    swrl:classPredicate bim:EIRCompliant .
+
+[] a swrl:Imp ;
+    rdfs:label "r-17" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:classPredicate bim:AuthorisedInformationContainer ] [ a swrl:DatavaluedPropertyAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+                swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/format> ;
+                swrl:propertyPredicate bim:hasFileType ] ) ;
+    swrl:head ( [ a swrl:BuiltinAtom ;
+                swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ) ;
+                swrl:builtin sqwrl:select ] ) .
+
+[] a swrl:DatavaluedPropertyAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:argument2 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/format> ;
+    swrl:propertyPredicate bim:hasFileType .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ;
+    swrl:classPredicate bim:AuthorisedInformationContainer .
+
+[] a swrl:BuiltinAtom ;
+    swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/IM> ) ;
+    swrl:builtin sqwrl:select .
+
+[] a swrl:Imp ;
+    rdfs:label "r-13" ;
+    swrla:isRuleEnabled true ;
+    rdfs:comment "" ;
+    swrl:body ( [ a swrl:ClassAtom ;
+                swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+                swrl:classPredicate bim:AuthorisedInformationContainer_AP ] ) ;
+    swrl:head ( [ a swrl:BuiltinAtom ;
+                swrl:arguments ( <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ) ;
+                swrl:builtin sqwrl:select ] ) .
+
+[] a swrl:ClassAtom ;
+    swrl:argument1 <http://www.semanticweb.org/adeye/ontologies/2023/7/BIMStandards/x> ;
+    swrl:classPredicate bim:AuthorisedInformationContainer_AP .
+
